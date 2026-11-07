@@ -8,6 +8,12 @@ Spawned by: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical
 
 Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/000 Cubical Analysis I Thought Stream#^spawn-entry-058631|^spawn-entry-058631]]
 
+Weekly Problem Attempt Notes: [[001 Weekly Mikan Problem Attempts 26 Wk 44]]
+
+Prev : [[005 Cubical Analysis I Thought Stream 26 Wk 43]]
+
+Next : [[008 Cubical Analysis I Thought Stream 26 Wk 45]]
+
 # Journal
 
 2026-10-28 Wk 44 Wed - 09:58 +03:00

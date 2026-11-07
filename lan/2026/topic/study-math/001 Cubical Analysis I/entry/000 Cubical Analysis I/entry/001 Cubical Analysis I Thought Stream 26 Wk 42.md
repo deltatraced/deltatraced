@@ -329,6 +329,10 @@ m'<m =
 
 Then we can refine the `(λ s → s)` substs we've added, either by filling in a path, or refining it to only replace a part of the definition and then filling in a path.
 
+--/ 2026-11-04 Wk 45 Wed - 01:49 +03:00
+
+More on this and another example is given in  [[009 Subst template strategy entry 26 wk 45]].
+
 --/
 
 2026-10-16 Wk 42 Fri - 06:09 +03:00

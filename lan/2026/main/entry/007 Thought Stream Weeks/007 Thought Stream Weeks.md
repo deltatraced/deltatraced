@@ -50,3 +50,7 @@ Spawn [[lan/2026/main/entry/007 Thought Stream Weeks/entry/009 TSW Resources]] ^
 2026-11-02 Wk 45 Mon - 00:57 +03:00
 
 Spawn [[lan/2026/main/entry/007 Thought Stream Weeks/entry/011 TSW 26 Wk 45]] ^spawn-entry-00dfea
+
+2026-11-02 Wk 45 Mon - 22:15 +03:00
+
+Spawn [[012 Talkbox Weeks 26]] ^spawn-entry-2428bf

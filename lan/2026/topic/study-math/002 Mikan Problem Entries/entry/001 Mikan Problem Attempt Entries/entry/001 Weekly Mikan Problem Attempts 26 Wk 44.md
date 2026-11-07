@@ -8,11 +8,8 @@ Spawned by: [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mika
 
 Spawned in: [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/000 Weekly Mikan Problem Attempts#^spawn-entry-b1f228|^spawn-entry-b1f228]]
 
+Cubical Analysis Thought Stream: [[007 Cubical Analysis I Thought Stream 26 Wk 44]]
 # Journal
-
-2026-11-01 Wk 44 Sun - 09:23 +03:00
-
-General week notes: [[008 TSW 26 Wk 44]]
 
 ## ≡≃≡code-Fin
 

@@ -9,7 +9,7 @@ Spawned by: [[lan/2026/topic/study-math/000 CQTS Intro to Cubical/wikiproc/000 W
 
 Spawned in: [[lan/2026/topic/study-math/000 CQTS Intro to Cubical/wikiproc/000 Wiki Proc CQTS Intro to Cubical/entry/001 Proc CQTS retract equiv#^spawn-invst-acfdc3|^spawn-invst-acfdc3]]
 
-Errata: [[003 Errata CQTS How do we interpret retract and section?]]
+Errata: [[003 Errata - CQTS How do we interpret retract and section?]]
 
 Overview: [[000 Overview Wiki Proc CQTS Intro to Cubical]]
 
@@ -19,7 +19,7 @@ Iterations: [[004 Iterations for Proc CQTS retract equiv]]
 
 2026-06-17 Wk 25 Wed - 12:30 +03:00
 
-Spawn [[003 Errata CQTS How do we interpret retract and section?]] ^spawn-entry-71d2d9
+Spawn [[003 Errata - CQTS How do we interpret retract and section?]] ^spawn-entry-71d2d9
 
 2026-06-17 Wk 25 Wed - 11:26 +03:00
 
@@ -93,7 +93,7 @@ when it *has* a section.
 
 This is a bit confusing, but `isSection f g` can be interpreted as saying `f has the section g`, where g being a `section`  (of `f`) means that `g` maps the space `B` to a section in the space `A`, so that it can be recovered via `f` (hence being a one-sided inverse).
 
-[[003 Errata CQTS How do we interpret retract and section?#^errata1|errata1]]
+[[003 Errata - CQTS How do we interpret retract and section?#^errata1|errata1]]
 
 `isRetract f g'` can be interpreted as saying `g' is a retract of f because f is a section of g'.`. Similarly, because we know `isSection f g` (`g is a section of f`), we know that `f` is a retract of `g`: (`isRetract g f`).
 

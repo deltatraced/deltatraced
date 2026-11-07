@@ -14,25 +14,10 @@ Spawned in: [[lan/2026/main/entry/006 Now Logs/006 Now Logs#^spawn-entry-86242d|
 
 2026-08-22 Wk 34 Sat - 03:41 +03:00
 
-**Building clusterlinemd**
+Spawn [[lan/2026/main/entry/006 Now Logs/entry/005 Now Focus Change 26 Wk 34]] ^spawn-entry-201c46
 
-I am migrating from obsidian, and trying silverbullet.md. An opportunity to formalize my note taking system with tools. I call my note taking system `clusterline` (you can see clusters of notes, all progressing in unison across the timeline).
+2026-11-03 Wk 45 Tue - 01:53 +03:00
 
-Ongoing development of clusterline for silverbullet: https://codeberg.org/lan22h/clusterline-sb
+Spawn [[lan/2026/main/entry/006 Now Logs/entry/004 Now Focus change 26 Wk 45]] ^spawn-entry-f919ba
 
-You can check notes on the technical development: [[000 Overview clusterline getting started]]
 
-You can learn about the concepts of the system: [[003 Wiki Clusterline Concepts]]
-
-You can check some posts about it: [[lan/archived/2026-05-21_2026/main/wiki/001 Wiki Categories/entries/002 Posts]]
-
-**Ping Pong Score Keeping**
-
-Creating a simple ping pong score keeping website while I play with friends and family.
-
-[[000 Wiki ping-pong-score-ts]]
-
-**Wanted to get back to**
-
-- Studying Cubical Agda and solving the exercises in https://cqts.github.io/introduction-to-cubical
-	- [[lan/archived/2026-05-21_2026/topic/practice/tutorials/lang/cubical-agda/wiki/2026/000 introduction-to-cubical archive/000 introduction-to-cubical archive]]
