@@ -18,3 +18,11 @@ Spawn [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Prob
 
 Spawn [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/002 Weekly Mikan Problem Attempts 26 Wk 45]] ^spawn-entry-1c38fa
 
+2026-11-10 Wk 46 Tue - 15:53 +03:00
+
+Spawn [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/010 Weekly Mikan Problem Attempts 26 Wk 46]] ^spawn-entry-6afba1
+
+2026-11-29 Wk 48 Sun - 13:35 +03:00
+
+Spawn [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/012 Weekly Mikan Problem Attempts 26 Wk 48]] ^spawn-entry-754eea
+

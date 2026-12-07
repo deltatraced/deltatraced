@@ -31,8 +31,8 @@ This project, and [[Project - TTM|TTM]] are the predecessors to my note taken me
 # 4 Achievements
 
 - Used IDA and heuristics to export most of the code and data and ensure that it builds to the sha1sum checksum of the file in the original game cartridge.
--Project is able to compress and decompress assets and still achieve identical file checksum
--Built a tool to extract over 42,000 text script assets
+- Project is able to compress and decompress assets and still achieve identical file checksum
+- Built a tool to extract over 42,000 text script assets
 - Built a macro system for structs in assembly to document ROM and RAM structs in the game
 - Discovered data structures automatically through static analysis and extracting runtime information from the game while it's running
 - [bn_repo_editor](https://github.com/LanHikari22/bn_repo_editor) is able to process 11.4 million tokens across the entire repository in around 100 seconds.

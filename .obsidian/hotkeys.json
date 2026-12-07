@@ -121,5 +121,29 @@
       ],
       "key": "O"
     }
+  ],
+  "templater-obsidian:insert-templater": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "E"
+    }
+  ],
+  "obsidian-scroll-to-top-plugin:scroll-to-bottom": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "PageDown"
+    }
+  ],
+  "obsidian-scroll-to-top-plugin:scroll-to-top": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "PageUp"
+    }
   ]
 }

@@ -54,3 +54,19 @@ Spawn [[lan/2026/main/entry/007 Thought Stream Weeks/entry/011 TSW 26 Wk 45]] ^s
 2026-11-02 Wk 45 Mon - 22:15 +03:00
 
 Spawn [[012 Talkbox Weeks 26]] ^spawn-entry-2428bf
+
+2026-11-09 Wk 46 Mon - 15:37 +03:00
+
+Spawn [[lan/2026/main/entry/007 Thought Stream Weeks/entry/018 TSW 26 Wk 46]] ^spawn-entry-e03a8a
+
+2026-11-18 Wk 47 Wed - 21:29 +03:00
+
+Spawn [[lan/2026/main/entry/007 Thought Stream Weeks/entry/021 TSW 26 Wk 47]] ^spawn-entry-c1e4f6
+
+2026-11-23 Wk 48 Mon - 00:40 +03:00
+
+Spawn [[lan/2026/main/entry/007 Thought Stream Weeks/entry/022 TSW 26 Wk 48]] ^spawn-entry-57c6bf
+
+2026-12-01 Wk 49 Tue - 12:10 +03:00
+
+Spawn [[lan/2026/main/entry/007 Thought Stream Weeks/entry/024 TSW 26 Wk 49]] ^spawn-entry-1dae8c

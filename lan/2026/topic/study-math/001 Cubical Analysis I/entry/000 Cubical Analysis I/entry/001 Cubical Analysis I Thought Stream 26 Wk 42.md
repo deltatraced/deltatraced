@@ -331,7 +331,7 @@ Then we can refine the `(λ s → s)` substs we've added, either by filling in a
 
 --/ 2026-11-04 Wk 45 Wed - 01:49 +03:00
 
-More on this and another example is given in  [[009 Subst template strategy entry 26 wk 45]].
+More on this and another example is given in  [[009 Subst template strategy entry 26 wk 45 - Latest - Deprecated]].
 
 --/
 

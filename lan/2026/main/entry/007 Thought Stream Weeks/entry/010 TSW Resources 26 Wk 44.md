@@ -10,6 +10,8 @@ Spawned in: [[lan/2026/main/entry/007 Thought Stream Weeks/entry/009 TSW Resourc
 
 Thought Stream: [[008 TSW 26 Wk 44]]
 
+Next: [[023 TSW Resources 26 Wk 48]]
+
 # Journal
 
 2026-10-29 Wk 44 Thu - 23:22 +03:00

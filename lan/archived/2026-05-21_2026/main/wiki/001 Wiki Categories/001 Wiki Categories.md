@@ -1,7 +1,7 @@
 
 **About me**
 
-Find a description of some of the projects I build [[Projects|here]]. Find my resume [[Software Engineer (Resume)|here]].
+Find a description of some of the projects I build [[lan/archived/2026-05-21_2026/portfolio/Projects|here]]. Find my resume [[lan/archived/2026-05-21_2026/portfolio/resume/Computer Engineer (Resume)|here]].
 
 **General**
 
@@ -14,7 +14,7 @@ Find a description of some of the projects I build [[Projects|here]]. Find my re
 
 **Study**
 
-- [[000 Analysis I Terrance Tao Proofs]]
+- [[000 Analysis I Terence Tao Proofs]]
 	- Writing my proofs for the problems in the book
 - [[001 Math Problems]]
 	- Different math problems I encounter that I want to solve but aren't necessarily part of a course or a track.

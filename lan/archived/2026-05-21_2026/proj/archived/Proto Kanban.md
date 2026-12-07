@@ -15,7 +15,7 @@ kanban-plugin: list
 
 ## Active
 
-- [ ] [[lan/archived/2026-05-21_2025/microproj/001 Rust Diesel Event Sourcing/README|001 Rust Diesel Event Sourcing]]
+- [ ] [[README - Rust Diesel Event Sourcing|001 Rust Diesel Event Sourcing]]
 
 
 ## Done

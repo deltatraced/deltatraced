@@ -10,9 +10,11 @@ Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical
 
 Prev: [[007 Cubical Analysis I Thought Stream 26 Wk 44]]
 
+Next: [[016 Cubical Analysis I Thought Stream 26 Wk 46]]
+
 Mikan Problem Attempt Entries: [[002 Weekly Mikan Problem Attempts 26 Wk 45]]
 
-Week Thought Stream: [[011 TSW 26 Wk 45]]
+General: [[011 TSW 26 Wk 45]]
 
 # Journal
 
@@ -62,7 +64,7 @@ Learned about it through https://github.com/martinescardo/TypeTopology/blob/mast
 
 2026-11-04 Wk 45 Wed - 01:43 +03:00
 
-Spawn [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/009 Subst template strategy entry 26 wk 45]] ^spawn-entry-29ba8b
+Spawn [[009 Subst template strategy entry 26 wk 45 - Latest - Deprecated]] ^spawn-entry-29ba8b
 
 2026-11-04 Wk 45 Wed - 05:48 +03:00
 
@@ -78,7 +80,7 @@ But we can do `C-s w` at the beginning of a word, and it'll grab it for search. 
 
 2026-11-04 Wk 45 Wed - 12:49 +03:00
 
-Spawn [[010 Subst path obligations and direction of information flow entry 26 wk 45]] ^spawn-entry-fb7e29
+Spawn [[010 Subst path obligations and direction of information flow entry 26 wk 45 - Deprecated]] ^spawn-entry-fb7e29
 
 2026-11-04 Wk 45 Wed - 13:37 +03:00
 
@@ -148,6 +150,27 @@ Another person mentioned that uniqueness of euclidean division is an important r
 
 This is for `is-EuclidDiv-unique`
 
-Got help in the math server. More on that in  [[008 Mikan Problem Entry is-EuclidDiv-unique]].
+Got help in the math server. More on that in  [[008 Mikan Problem Attempt Entry is-EuclidDiv-unique]].
 
 --/
+
+2026-11-08 Wk 45 Sun - 08:52 +03:00
+
+Renaming
+
+```haskell
+≤ℕ-+ℕ-r-≃ :
+    (a b c : ℕ)
+  → (a ≤ℕ b) ≃ ((a +ℕ c) ≤ℕ (b +ℕ c))
+```
+
+to
+
+```haskell
+≤ℕ-cancel-+ℕ-r-≃ :
+    (a b c : ℕ)
+  → ((a +ℕ c) ≤ℕ (b +ℕ c)) ≃ (a ≤ℕ b) 
+```
+
+since we should prefer to start from the expression with more constructions. (apply to reduce the structure, apply symmetrically to produce the structure orientation convention)
+

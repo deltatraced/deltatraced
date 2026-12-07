@@ -26,3 +26,23 @@ Spawn [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analy
 
 Spawn [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/008 Cubical Analysis I Thought Stream 26 Wk 45]] ^spawn-entry-cb2591
 
+2026-11-09 Wk 46 Mon - 15:34 +03:00
+
+Spawn [[016 Cubical Analysis I Thought Stream 26 Wk 46]] ^spawn-entry-c8c2b5
+
+2026-11-18 Wk 47 Wed - 22:07 +03:00
+
+Spawn [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/021 Cubical Analysis I Thought Stream 26 Wk 47]] ^spawn-entry-cdefae
+
+2026-11-20 Wk 47 Fri - 23:10 +03:00
+
+Spawn [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/023 Reading HoTT Book Thought Stream]] ^spawn-entry-d12455
+
+2026-11-27 Wk 48 Fri - 15:57 +03:00
+
+Spawn [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/028 Cubical Analysis I Thought Stream 26 Wk 48]] ^spawn-entry-c7bc08
+
+2026-12-01 Wk 49 Tue - 23:00 +03:00
+
+Spawn [[029 Cubical Analysis I Thought Stream 26 Wk 49]] ^spawn-entry-9cfb12
+

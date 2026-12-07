@@ -231,3 +231,7 @@ nz-v-r'<ₚsb = <ℕ≃<ℕₚ r' (suc b) .map r'<sb |→ <ℕₚ→valₚ |→ 
 p-r'<ₚsb : (suc b) ≡ r' +ℕ v-r'<ₚsb
 p-r'<ₚsb = <ℕ≃<ℕₚ r' (suc b) .map r'<sb |→ <ℕₚ→prf
 ```
+
+2026-11-07 Wk 45 Sat - 19:41 +03:00
+
+I wonder if it's called `mikan` because of `kan filling operation` as you can find in the cubical type theory paper https://arxiv.org/pdf/1611.02108

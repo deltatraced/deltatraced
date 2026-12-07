@@ -1,6 +1,6 @@
 # What?
 
-Here I document what I am currently up to.
+Here I document what I am currently up to (and it's also a central hub to point elsewhere).
 
 # Sharing
 
@@ -12,18 +12,19 @@ If you use a similar system or know of such a system, please share it in https:/
 
 - I usually have a week log capturing what I'm doing and working on. I call it a thought stream. It's a space where I dump some things that's been on my mind in a given week: [[007 Thought Stream Weeks]]
 - Sometimes I write posts, they go to [[002 Posts]].
-- Sometimes I just write [[012 Talkbox Weeks 26|talkboxes]]! which is more stream of consciousness writing, and is inspired by [~satori](https://tilde.club/~satori/) as I explain in [[015 Talkbox 26 Wk 45 But thought streams are not talkboxes]]
+- Sometimes I just write [[012 Talkbox Weeks 26|talkboxes]]! which is more stream of consciousness writing, and is inspired by [~satori](https://tilde.club/~satori/) as I explain in [[015 But thought streams are not talkboxes Talkbox 26 Wk 45]].
 - I also try to separate useful resources I find on a weekly basis from the dump of thoughts that week: [[009 TSW Resources]]
 - Sometimes, the week had significant developments I wanna note: [[001 End of Week Log]]
 - Sometimes I experiment with more structured concept writing and exploration.  Examples:
 	-  [[003 Wiki Clusterline Concepts]] which talks about concepts regarding how I organize these note spaces you find here.
 - Tasks don't care about what week it is sometimes. So I track them in the [[002 Inbox]].
+- If you want to work with me, you can check out [[work]] for services offered.
 - Of course I also have an old/outdated attempt at cataloging stuff: [[lan/archived/2026-05-21_2026/main/wiki/001 Wiki Categories/001 Wiki Categories]].
 - This is a now page. Learn more about them from https://sive.rs/nowff.
 
 **Other project now pages**
-- [Golden-sun Reverse Engineering now](https://github.com/FutureFractal/goldensun-notes/blob/webview/lan/now.md)
-- [Megaman Battle Network 6 Reverse Engineering now](https://github.com/dism-exe/dism-exe-notes/blob/webview/lan/now.md)
+- [Golden-sun Reverse Engineering now](https://github.com/FutureFractal/goldensun-notes/blob/webview/lan/now.md) (currently inactive)
+- [Megaman Battle Network 6 Reverse Engineering now](https://github.com/dism-exe/dism-exe-notes/blob/webview/lan/now.md) (currently inactive)
 
 I guess I do a lot of things here! The rest of the now page is dedicated towards expressing what I am currently up to!
 

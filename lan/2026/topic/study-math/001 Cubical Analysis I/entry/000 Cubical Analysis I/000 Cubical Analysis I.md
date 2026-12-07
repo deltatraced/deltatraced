@@ -1,4 +1,14 @@
 
+# What?
+
+A place where my math studying goes in general as I am still working on real Analysis I in cubical agda. But this can also branch into related topics.
+
+I have weekly thought stream notes,
+
+- [[000 Cubical Analysis I Thought Stream]]
+- [[023 Reading HoTT Book Thought Stream]]
+
+Thought streams are exploratory and spontaneous. They are a space where ideas first go as I engage in the activity of reading or working through problems. But if the work is structured enough it can branch from there to its own entry.
 # Journal
 
 2026-10-14 Wk 42 Wed - 11:10 +03:00

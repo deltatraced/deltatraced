@@ -3,6 +3,8 @@
 
 **Task Inbox**
 
+- [[011 Allow Nvim and Emacs Evil Extension to include shortcut for commenting out visual selected region]]
+
 **Issue Inbox**
 
 **Current Focus Inbox**
@@ -12,7 +14,7 @@
 # Inbox Sorts
 
 - [[002 Pend Inbox]]
-- [[001 Done Outbox]]
+- [[001 Done Inbox]]
 - [[004 Out of Focus Inbox]]
 - [[003 Inbox Sort Change Logs]]
 

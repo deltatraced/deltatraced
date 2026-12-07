@@ -44,7 +44,7 @@ Then with some manipulation, we finally correspond the witness `w`:
           a +ℕ v-a≤b +ℕ v-c≤d +ℕ c
             ≡⟨ {!!} ⟩ -- ↓
           a +ℕ (v-a≤b +ℕ v-c≤d) +ℕ c
-            ≡⟨ {- w corresponds -} {!!} ⟩ -- ↕
+            ≡⟨ {- w corresponds -} {!!} ⟩ -- ↕c
           a +ℕ w +ℕ c
             ≡⟨ {!!} ⟩ -- ↑
           a +ℕ (w +ℕ c)
@@ -59,7 +59,7 @@ Here we can see that we can replace `w` with `(v-a≤b +ℕ v-c≤d)` and everyt
 
 ```haskell
           a +ℕ (v-a≤b +ℕ v-c≤d) +ℕ c
-            ≡⟨ {- w corresponds -} {!!} ⟩ -- ↕
+            ≡⟨ {- w corresponds -} {!!} ⟩ -- ↕c
           a +ℕ w +ℕ c
 ```
 
@@ -86,11 +86,11 @@ I started with `a +ℕ c +ℕ w`, and then made a new term `a +ℕ (c +ℕ w)` t
 
 ```haskell
           a +ℕ (v-a≤b +ℕ v-c≤d) +ℕ c
-            ≡⟨ {!!} ⟩ -- ↕to - 
+            ≡⟨ {!!} ⟩ -- ↕c
           a +ℕ w +ℕ c
 ```
 
-Here we use `↕` to indicate that it we're neither building from above nor below, but meeting in the middle, so all that's left is to fill in a path. 
+Here we use `↕c` to indicate that it we're neither building from above nor below, but meeting in the middle, so all that's left is to fill in a path. 
 
 (aside)
 I guess if someone is used to reading double arrow as the AND of both directions it might sound weird, like we're building both from above and from below. But since this doesn't make sense here, this interpretation of it is better: We're filling in the middle path, and that's it, rather than using the path as a means to construct a new term.
@@ -111,23 +111,23 @@ Here is our full witness proof, up until `w` corresponds and we leave that part 
      witness : (w : ℕ) → b +ℕ d ≡ a +ℕ c +ℕ w
      witness w =
        b +ℕ d
-         ≡⟨ ap (_+ℕ d) p-a≤b ⟩ -- ↓
+         ≡⟨ ap (_+ℕ d) p-a≤b ⟩ -- ↓c
        a +ℕ v-a≤b +ℕ d
-         ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) p-c≤d ⟩ -- ↓
+         ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) p-c≤d ⟩ -- ↓c
        a +ℕ v-a≤b +ℕ (c +ℕ v-c≤d)
-         ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) (+ℕ-comm c v-c≤d) ⟩ -- ↓
+         ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) (+ℕ-comm c v-c≤d) ⟩ -- ↓c
        a +ℕ v-a≤b +ℕ (v-c≤d +ℕ c)
-         ≡⟨ +ℕ-assoc (a +ℕ v-a≤b) v-c≤d c ⟩ -- ↓
+         ≡⟨ +ℕ-assoc (a +ℕ v-a≤b) v-c≤d c ⟩ -- ↓c
        a +ℕ v-a≤b +ℕ v-c≤d +ℕ c
-         ≡⟨ ap (_+ℕ c) (sym (+ℕ-assoc a v-a≤b v-c≤d)) ⟩ -- ↓
+         ≡⟨ ap (_+ℕ c) (sym (+ℕ-assoc a v-a≤b v-c≤d)) ⟩ -- ↓c
        a +ℕ (v-a≤b +ℕ v-c≤d) +ℕ c
-         ≡⟨ {- w corresponds -} {!!} ⟩ -- ↕
+         ≡⟨ {- w corresponds -} {!!} ⟩ -- ↕c
        a +ℕ w +ℕ c
-         ≡⟨ sym (+ℕ-assoc a w c) ⟩ -- ↑
+         ≡⟨ sym (+ℕ-assoc a w c) ⟩ -- ↑c
        a +ℕ (w +ℕ c)
-         ≡⟨ ap (a +ℕ_) (+ℕ-comm w c) ⟩ -- ↑
+         ≡⟨ ap (a +ℕ_) (+ℕ-comm w c) ⟩ -- ↑c
        a +ℕ (c +ℕ w)
-         ≡⟨ +ℕ-assoc a c w ⟩ -- ↑
+         ≡⟨ +ℕ-assoc a c w ⟩ -- ↑c
        a +ℕ c +ℕ w
          ∎
 ≤ℕ-inequal-+ℕ-l a b c d a≤b c≤d .snd = {!!}
@@ -146,23 +146,23 @@ Now we fill in the corresponding term for the witness and comment out the soluti
   --   witness : (w : ℕ) → b +ℕ d ≡ a +ℕ c +ℕ w
   --   witness w =
   --     b +ℕ d
-  --       ≡⟨ ap (_+ℕ d) p-a≤b ⟩ -- ↓
+  --       ≡⟨ ap (_+ℕ d) p-a≤b ⟩ -- ↓c
   --     a +ℕ v-a≤b +ℕ d
-  --       ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) p-c≤d ⟩ -- ↓
+  --       ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) p-c≤d ⟩ -- ↓c
   --     a +ℕ v-a≤b +ℕ (c +ℕ v-c≤d)
-  --       ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) (+ℕ-comm c v-c≤d) ⟩ -- ↓
+  --       ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) (+ℕ-comm c v-c≤d) ⟩ -- ↓c
   --     a +ℕ v-a≤b +ℕ (v-c≤d +ℕ c)
-  --       ≡⟨ +ℕ-assoc (a +ℕ v-a≤b) v-c≤d c ⟩ -- ↓
+  --       ≡⟨ +ℕ-assoc (a +ℕ v-a≤b) v-c≤d c ⟩ -- ↓c
   --     a +ℕ v-a≤b +ℕ v-c≤d +ℕ c
-  --       ≡⟨ ap (_+ℕ c) (sym (+ℕ-assoc a v-a≤b v-c≤d)) ⟩ -- ↓
+  --       ≡⟨ ap (_+ℕ c) (sym (+ℕ-assoc a v-a≤b v-c≤d)) ⟩ -- ↓c
   --     a +ℕ (v-a≤b +ℕ v-c≤d) +ℕ c
-  --       ≡⟨ {- w corresponds -} ? ⟩ -- ↕
+  --       ≡⟨ {- w corresponds -} ? ⟩ -- ↕c
   --     a +ℕ w +ℕ c
-  --       ≡⟨ sym (+ℕ-assoc a w c) ⟩ -- ↑
+  --       ≡⟨ sym (+ℕ-assoc a w c) ⟩ -- ↑c
   --     a +ℕ (w +ℕ c)
-  --       ≡⟨ ap (a +ℕ_) (+ℕ-comm w c) ⟩ -- ↑
+  --       ≡⟨ ap (a +ℕ_) (+ℕ-comm w c) ⟩ -- ↑c
   --     a +ℕ (c +ℕ w)
-  --       ≡⟨ +ℕ-assoc a c w ⟩ -- ↑
+  --       ≡⟨ +ℕ-assoc a c w ⟩ -- ↑c
   --     a +ℕ c +ℕ w
   --       ∎
 ≤ℕ-inequal-+ℕ-l a b c d a≤b c≤d .snd = {!!}
@@ -195,30 +195,32 @@ Now our goal for the second component largely mirrors the first, so we can copy 
 ```haskell
 ≤ℕ-inequal-+ℕ-l a b c d (v-a≤b , p-a≤b) (v-c≤d , p-c≤d) .snd =
     b +ℕ d
-      ≡⟨ ap (_+ℕ d) p-a≤b ⟩ -- ↓
+      ≡⟨ ap (_+ℕ d) p-a≤b ⟩ -- ↓c
     a +ℕ v-a≤b +ℕ d
-      ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) p-c≤d ⟩ -- ↓
+      ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) p-c≤d ⟩ -- ↓c
     a +ℕ v-a≤b +ℕ (c +ℕ v-c≤d)
-      ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) (+ℕ-comm c v-c≤d) ⟩ -- ↓
+      ≡⟨ ap ((a +ℕ v-a≤b) +ℕ_) (+ℕ-comm c v-c≤d) ⟩ -- ↓c
     a +ℕ v-a≤b +ℕ (v-c≤d +ℕ c)
-      ≡⟨ +ℕ-assoc (a +ℕ v-a≤b) v-c≤d c ⟩ -- ↓
+      ≡⟨ +ℕ-assoc (a +ℕ v-a≤b) v-c≤d c ⟩ -- ↓c
     a +ℕ v-a≤b +ℕ v-c≤d +ℕ c
-      ≡⟨ ap (_+ℕ c) (sym (+ℕ-assoc a v-a≤b v-c≤d)) ⟩ -- ↓
+      ≡⟨ ap (_+ℕ c) (sym (+ℕ-assoc a v-a≤b v-c≤d)) ⟩ -- ↓c
     a +ℕ (v-a≤b +ℕ v-c≤d) +ℕ c
-      ≡⟨ {- w corresponds -} refl ⟩ -- ↕
+      ≡⟨ {- w corresponds -} refl ⟩ -- ↕c
     a +ℕ (v-a≤b +ℕ v-c≤d) +ℕ c
-      ≡⟨ sym (+ℕ-assoc a (v-a≤b +ℕ v-c≤d) c) ⟩ -- ↑
+      ≡⟨ sym (+ℕ-assoc a (v-a≤b +ℕ v-c≤d) c) ⟩ -- ↑c
     a +ℕ ((v-a≤b +ℕ v-c≤d) +ℕ c)
-      ≡⟨ ap (a +ℕ_) (+ℕ-comm (v-a≤b +ℕ v-c≤d) c) ⟩ -- ↑
+      ≡⟨ ap (a +ℕ_) (+ℕ-comm (v-a≤b +ℕ v-c≤d) c) ⟩ -- ↑c
     a +ℕ (c +ℕ (v-a≤b +ℕ v-c≤d))
-      ≡⟨ +ℕ-assoc a c (v-a≤b +ℕ v-c≤d) ⟩ -- ↑
+      ≡⟨ +ℕ-assoc a c (v-a≤b +ℕ v-c≤d) ⟩ -- ↑c
     a +ℕ c +ℕ (v-a≤b +ℕ v-c≤d)
       ∎
 ```
 
 And we've solved `to`!
 
-We can leave `≡⟨ {- w corresponds -} refl ⟩ -- ↕` to indicate that it is following from the commented out proof above.
+We can leave `≡⟨ {- w corresponds -} refl ⟩ -- ↕c` to indicate that it is following from the commented out proof above.
+
+Update on the construction arrow comments: [[015 Direction of construction comments entry 26 wk 45 - Versions]]
 
 # Journal
 
@@ -251,3 +253,7 @@ Spawn [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Prob
 2026-11-04 Wk 45 Wed - 12:09 +03:00
 
 Fixed the explanation.
+
+2026-11-08 Wk 45 Sun - 13:44 +03:00
+
+Fixed it again! [[015 Direction of construction comments entry 26 wk 45 - Versions]]

@@ -1,6 +1,6 @@
 # 1 Objective
 
-As mentioned in the proto [[lan/archived/2026-05-21_2025/microproj/002 Rust Diesel Extensions/README|README]],
+As mentioned in the proto [[README - Rust Diesel Extensions|README - Rust Diesel Extensions]],
 
 The idea proposal can be found in: [Configurable Extension Tables with extension compatibility rules](https://github.com/dbmint/dbmint-notes/blob/a9e8bd75959c08643bc8f20108c8bfe027058945/lan/docs/2025/001%20New%20Feature%20Proposals.md#73-configurable-extension-tables-with-extension-compatibility-rules)
 

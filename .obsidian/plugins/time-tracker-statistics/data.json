@@ -1,0 +1,29 @@
+{
+  "firstDayOfWeek": 1,
+  "monthlyNotesFolder": "",
+  "showChartsInNotes": false,
+  "targetRules": false,
+  "targetPeriod": "day",
+  "holidayRegion": "",
+  "vacationDaysPerYear": 0,
+  "vacationCarryOver": false,
+  "vacationFirstYear": 0,
+  "vacationCarriedIntoFirstYear": 0,
+  "categories": [
+    {
+      "name": "Work",
+      "tags": [
+        "#work"
+      ],
+      "target": "08:00:00"
+    },
+    {
+      "name": "Leisure",
+      "tags": [
+        "#leisure"
+      ],
+      "target": "00:00:00"
+    }
+  ],
+  "lastSeenVersion": "2.2.0"
+}

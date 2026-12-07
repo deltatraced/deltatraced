@@ -138,4 +138,6 @@ git commit # out { [main 5901003] json/pr000: Fix escapes being interpreted in j
 
 OK
 
-**
+2026-12-04 Wk 49 Fri - 19:17 +03:00
+
+Project now is under `/home/lan/src/cloned/cb/lan22h-experiments/cli-tools/jrn/2026/wk36/pr000-fix-partial-json-arr` since the multi-project repo is now organized by year/week journal + tags.

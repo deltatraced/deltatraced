@@ -1,4 +1,5 @@
 {
   "dateFormat": "YYYY-MM-DD \\W\\k \\\\W ddd",
-  "timeFormat": "HH:mm Z"
+  "timeFormat": "HH:mm Z",
+  "folder": ""
 }
