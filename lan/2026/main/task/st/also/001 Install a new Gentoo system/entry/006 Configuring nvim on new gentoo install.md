@@ -84,3 +84,9 @@ I want to find this `<C-X><C-O>` autocompletion mode. In neovim it says `^X mode
 2026-08-23 Wk 34 Sun - 06:39 +03:00
 
 Spawn [[009 Configure haskell lsp for neovim]] ^spawn-task-48de34
+
+2026-12-18 Wk 51 Fri - 23:18 +03:00
+
+Spawn [[012 Configure ts html and scss lsp in nvim]] ^spawn-task-789bb3
+
+Spawn [[lan/2026/main/task/st/also/001 Install a new Gentoo system/task/013 Configure idris2 lsp in nvim]] ^spawn-task-4dd8f8

@@ -4,7 +4,8 @@
 A client had a request for medals numbered 100 to 200, although in arabic. I modeled them programmatically as can be seen below before printing:
 
 ![[240506-W19M-gif1.gif]]
-# BC-250
+
+# BC-250 Mini PC Case
 
 A BC-250 case I 3D printed for a client after assembly.
 

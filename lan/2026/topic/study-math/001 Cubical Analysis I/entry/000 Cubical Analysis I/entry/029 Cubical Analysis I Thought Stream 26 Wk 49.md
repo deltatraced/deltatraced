@@ -8,6 +8,10 @@ Spawned by: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical
 
 Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/000 Cubical Analysis I Thought Stream#^spawn-entry-9cfb12|^spawn-entry-9cfb12]]
 
+Prev: [[028 Cubical Analysis I Thought Stream 26 Wk 48]]
+
+Next: [[030 Cubical Analysis I Thought Stream 26 Wk 50]]
+
 # Journal
 
 2026-12-01 Wk 49 Tue - 23:01 +03:00

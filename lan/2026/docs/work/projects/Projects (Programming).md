@@ -87,6 +87,9 @@ This is a project where we use a keypad, toy magnet speakers, a self-built DAC w
 
 The notes do play, however the quality of sound needs to be improved. This may require getting better parts.
 
+Here are Some notes on the project can be found [[000 Recovering old notes and documentation - Teensy2 Tiny Piano|here]].
+
+
 # 3 Activities
 
 ## 3.1 IEEE Xtreme

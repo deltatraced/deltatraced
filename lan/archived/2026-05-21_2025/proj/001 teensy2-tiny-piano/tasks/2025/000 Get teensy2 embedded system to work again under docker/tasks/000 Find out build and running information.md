@@ -12,6 +12,6 @@ From [[#^spawn-task-d5a49c]] in [[000 Get teensy2 embedded system to work again 
 
 Recovering some old notes:
 
-[[000 Recovering old notes and documentation]]
+[[000 Recovering old notes and documentation - Teensy2 Tiny Piano]]
 
 ### 3.1.1 Pend

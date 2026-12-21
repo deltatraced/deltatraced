@@ -10,6 +10,8 @@ Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical
 
 Prev: [[021 Cubical Analysis I Thought Stream 26 Wk 47]]
 
+Next: [[029 Cubical Analysis I Thought Stream 26 Wk 49]]
+
 Attempts Notes: [[012 Weekly Mikan Problem Attempts 26 Wk 48]]
 
 # Journal

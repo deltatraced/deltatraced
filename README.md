@@ -18,14 +18,6 @@
   <sub>Built with ❤︎ by Mohammed Alzakariya</sub>
 </div>
 
-1. [What?](#what)
-2. [See also](#see-also)
-3. [Mirrors](#mirrors)
-4. [Contributing](#contributing)
-5. [Come Chat](#come-chat)
-6. [Donation](#donation)
-7. [License](#license)
-
 # What?
 
 Welcome!
