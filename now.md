@@ -2,11 +2,19 @@
 
 Here I document what I am currently up to (and it's also a central hub to point elsewhere).
 
-# Sharing
+# Now
 
-I am looking for others who build public note taking systems like me for inspiration, discussion, collaboration, etc. 
+For prior focus, see [[000 Was in focus]].  Latest was [[004 Now Focus change 26 Wk 45]].
 
-If you use a similar system or know of such a system, please share it in https://codeberg.org/deltatraced/deltatraced/issues/1.
+2026-11-03 Wk 45 Tue - 01:58 +03:00
+
+**Formalizing Real Analysis I with cubical Agda**
+
+I've got the key results of cubical type theory like univalence to continue my math studying journey starting with real analysis I!
+
+All formalization work is in mikan and can be found in https://codeberg.org/lan22h-experiments/problems-mkn.
+
+Weekly progress on this front is typically found in [[000 Cubical Analysis I Thought Stream]].
 
 # Central Pages
 
@@ -28,16 +36,9 @@ If you use a similar system or know of such a system, please share it in https:/
 
 I guess I do a lot of things here! The rest of the now page is dedicated towards expressing what I am currently up to!
 
-# Now
+# Sharing
 
-For prior focus, see [[000 Was in focus]].  Latest was [[004 Now Focus change 26 Wk 45]].
+I am looking for others who build public note taking systems like me for inspiration, discussion, collaboration, etc. 
 
-2026-11-03 Wk 45 Tue - 01:58 +03:00
+If you use a similar system or know of such a system, please share it in https://codeberg.org/deltatraced/deltatraced/issues/1.
 
-**Formalizing Real Analysis I with cubical Agda**
-
-I've got the key results of cubical type theory like univalence to continue my math studying journey starting with real analysis I!
-
-All formalization work is in mikan and can be found in https://codeberg.org/lan22h-experiments/problems-mkn.
-
-Weekly progress on this front is typically found in [[000 Cubical Analysis I Thought Stream]].
