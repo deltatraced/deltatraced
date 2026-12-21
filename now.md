@@ -18,6 +18,7 @@ Weekly progress on this front is typically found in [[000 Cubical Analysis I Tho
 
 # Central Pages
 
+- If you want to work with me, you can check out [[work]] for services offered.
 - I usually have a week log capturing what I'm doing and working on. I call it a thought stream. It's a space where I dump some things that's been on my mind in a given week: [[007 Thought Stream Weeks]]
 - Sometimes I write posts, they go to [[002 Posts]].
 - Sometimes I just write [[012 Talkbox Weeks 26|talkboxes]]! which is more stream of consciousness writing, and is inspired by [~satori](https://tilde.club/~satori/) as I explain in [[015 But thought streams are not talkboxes Talkbox 26 Wk 45]].
@@ -26,7 +27,6 @@ Weekly progress on this front is typically found in [[000 Cubical Analysis I Tho
 - Sometimes I experiment with more structured concept writing and exploration.  Examples:
 	-  [[003 Wiki Clusterline Concepts]] which talks about concepts regarding how I organize these note spaces you find here.
 - Tasks don't care about what week it is sometimes. So I track them in the [[002 Inbox]].
-- If you want to work with me, you can check out [[work]] for services offered.
 - Of course I also have an old/outdated attempt at cataloging stuff: [[lan/archived/2026-05-21_2026/main/wiki/001 Wiki Categories/001 Wiki Categories]].
 - This is a now page. Learn more about them from https://sive.rs/nowff.
 
@@ -34,11 +34,22 @@ Weekly progress on this front is typically found in [[000 Cubical Analysis I Tho
 - [Golden-sun Reverse Engineering now](https://github.com/FutureFractal/goldensun-notes/blob/webview/lan/now.md) (currently inactive)
 - [Megaman Battle Network 6 Reverse Engineering now](https://github.com/dism-exe/dism-exe-notes/blob/webview/lan/now.md) (currently inactive)
 
-I guess I do a lot of things here! The rest of the now page is dedicated towards expressing what I am currently up to!
+# Get in touch
+
+Feel free to come and chat! I would love to meet new people!
+
+You can contact me by
+
+1. Email: mailto:lanhikarixx@gmail.com.
+2. Real-time Chat: [libera](https://libera.chat/) IRC in the room `##deltatraced`.
+
+# Support
+
+If you believe this project brings value, you can support me financially by
+[buying me a coffee](https://buymeacoffee.com/lan22h).
 
 # Sharing
 
 I am looking for others who build public note taking systems like me for inspiration, discussion, collaboration, etc. 
 
 If you use a similar system or know of such a system, please share it in https://codeberg.org/deltatraced/deltatraced/issues/1.
-
