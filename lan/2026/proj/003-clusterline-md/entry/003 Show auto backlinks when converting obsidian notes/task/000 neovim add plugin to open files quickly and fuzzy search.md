@@ -3,11 +3,11 @@ context_type: task
 status: done
 ---
 
-Parent: [[lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes]]
+Parent: [lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes](../003%20Show%20auto%20backlinks%20when%20converting%20obsidian%20notes.md)
 
-Spawned by: [[lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes]]
+Spawned by: [lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes](../003%20Show%20auto%20backlinks%20when%20converting%20obsidian%20notes.md)
 
-Spawned in: [[lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes#^spawn-task-969971|^spawn-task-969971]]
+Spawned in: [^spawn-task-969971](../003%20Show%20auto%20backlinks%20when%20converting%20obsidian%20notes.md#spawn-task-969971)
 
 # Journal
 
@@ -17,14 +17,14 @@ I have `fvis` and `fvio` that lets me do that in the terminal, but still wanna d
 
 https://github.com/nvim-telescope/telescope.nvim
 
-```lua
+````lua
 -- in /home/lan/src/cloned/cb/lan22h/dotfiles/etc/nvim/init_d/plugin/init.lua
 vim.pack.add{ { src = 'https://github.com/nvim-telescope/telescope.nvim' }, }
-```
+````
 
 `:checkhealth telescope` shows
 
-```
+````
 telescope:                                                          1 ⚠️  1 ❌
 
 Checking for required plugins
@@ -35,17 +35,17 @@ Checking external dependencies
 - ⚠️ WARNING fd: not found. Install [sharkdp/fd](https://github.com/sharkdp/fd) for extended capabilities
 
 ===== Installed extensions =====
-```
+````
 
 Ok, so let's instead add
 
-```lua
+````lua
 -- in /home/lan/src/cloned/cb/lan22h/dotfiles/etc/nvim/init_d/plugin/init.lua
 vim.pack.add{ { src = 'https://github.com/nvim-lua/plenary.nvim' }, }
 vim.pack.add{ { src = 'https://github.com/nvim-telescope/telescope.nvim' }, }
-```
+````
 
-```
+````
 
 ==============================================================================
 telescope:                                                                1 ⚠️
@@ -58,13 +58,13 @@ Checking external dependencies ~
 - ⚠️ WARNING fd: not found. Install [sharkdp/fd](https://github.com/sharkdp/fd) for extended capabilities
 
 ===== Installed extensions ===== ~
-```
+````
 
 2026-11-21 Wk 47 Sat - 04:09 +03:00
 
 Adding the recommended keybindings.
 
-```sh
+````sh
 # in /home/lan/src/cloned/cb/lan22h/dotfiles/etc/nvim/init_d/gh/nvim-telescope/telescope-nvim/init.lua
 
 local builtin = require('telescope.builtin')
@@ -72,7 +72,7 @@ vim.keymap.set('n', '<leader>ff', builtin.find_files, { desc = 'Telescope find f
 vim.keymap.set('n', '<leader>fg', builtin.live_grep, { desc = 'Telescope live grep' })
 vim.keymap.set('n', '<leader>fb', builtin.buffers, { desc = 'Telescope buffers' })
 vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope help tags' })
-```
+````
 
 This works!
 
@@ -92,7 +92,7 @@ So in normal mode we can do `?` to see the available keybindings, then we have `
 
 `:help telescope.layout` for information on the layout strategies. These mostly affect positioning of the prompt line, and result and preview boxes
 
-```lua
+````lua
 require('telescope').setup {
   defaults = {
     layout_strategy='vertical',
@@ -104,7 +104,7 @@ require('telescope').setup {
     },
   },
 }
-```
+````
 
 The width here helps with the too long entries a bit. Although we probably want to be able to use this at half screen (round 80 chars)
 
@@ -118,13 +118,13 @@ Disabling telescope in favor of this.
 
 Ok so we have `FzfLua` which will open a fuzzy window of different pickers, which is nice. But we can also do `FzfLua files` and `FzfLua grep`. There's also just `Fzf` which quickly opens a files picker.
 
-```lua
+````lua
 -- in /home/lan/src/cloned/cb/lan22h/dotfiles/etc/nvim/init_d/gh/ibhagwan/fzf-lua/init0.lua
 require('fzf-lua').setup({'fzf-vim'})
 
 vim.keymap.set('n', '<leader>ff', FzfLua.files, { desc = 'fzf-lua files' })
 vim.keymap.set('n', '<leader>fg', FzfLua.grep, { desc = 'fzf-lua grep' })
-```
+````
 
 File renamed from the usual `init.lua` to `init0.lua` because it seems to be ignoring changes to the file when it's called `init.lua` here for some reason. It will also work with `fzf-lua0/init.lua`, so likely due to conflicting with `fzf-lua` plugin's files.
 

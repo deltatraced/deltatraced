@@ -2,11 +2,11 @@
 context_type: entry
 ---
 
-Parent: [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/001 Mikan Problem Attempt Entries]]
+Parent: [lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/001 Mikan Problem Attempt Entries](../001%20Mikan%20Problem%20Attempt%20Entries.md)
 
-Spawned by: [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/012 Weekly Mikan Problem Attempts 26 Wk 48]]
+Spawned by: [lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/012 Weekly Mikan Problem Attempts 26 Wk 48](012%20Weekly%20Mikan%20Problem%20Attempts%2026%20Wk%2048.md)
 
-Spawned in: [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/012 Weekly Mikan Problem Attempts 26 Wk 48#^spawn-entry-07ba66|^spawn-entry-07ba66]]
+Spawned in: [^spawn-entry-07ba66](012%20Weekly%20Mikan%20Problem%20Attempts%2026%20Wk%2048.md#spawn-entry-07ba66)
 
 # Journal
 
@@ -14,7 +14,7 @@ Spawned in: [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mika
 
 Where we're currently at:
 
-```haskell
+````haskell
 module _
   {ℓ : Level}
   {A : Type ℓ}
@@ -52,19 +52,19 @@ module _
 -- S₁ : EnumSet A
 -- A  : Type ℓ
 -- ℓ  : Level
-```
+````
 
 2026-11-29 Wk 48 Sun - 14:54 +03:00
 
-First, how is it that a term `EnumSet-singleChoice S₂ ¬p` even possible?  We can see that `EnumSet-singleChoice S₂` expects `S₂ ≠ []ₑₛ` next, 
+First, how is it that a term `EnumSet-singleChoice S₂ ¬p` even possible?  We can see that `EnumSet-singleChoice S₂` expects `S₂ ≠ []ₑₛ` next,
 and `truncₑₛ S₁ S₂ p q i j ≠ []ₑₛ` is not that type!
 
 2026-11-29 Wk 48 Sun - 15:13 +03:00
 
-Oh it was because it was taking a square!  
+Oh it was because it was taking a square!
 
-- `EnumSet-singleChoice (p j)` has type `p j ≠ []ₑₛ → ∃ A`
-- `EnumSet-singleChoice (truncₑₛ S₁ S₂ p q i j)` has type `truncₑₛ S₁ S₂ p q i j ≠ []ₑₛ → ∃ A`
+* `EnumSet-singleChoice (p j)` has type `p j ≠ []ₑₛ → ∃ A`
+* `EnumSet-singleChoice (truncₑₛ S₁ S₂ p q i j)` has type `truncₑₛ S₁ S₂ p q i j ≠ []ₑₛ → ∃ A`
 
 Because the input was a square, then it could take exactly the type of `¬p`!
 
@@ -74,7 +74,7 @@ That explains the type, but of course this is not a solution, since it is exactl
 
 Also rewriting
 
-```diff
+````diff
 module _
   {ℓ : Level}
   where
@@ -88,4 +88,4 @@ module _
                            → (a₀ ::ₑₛ (a₁ ::ₑₛ as)) ≡ (a₀ ::ₑₛ as)
 -     truncₑₛ : (es₁ es₂ : EnumSet A) → (p q : es₁ ≡ es₂) → p ≡ q
 +     truncₑₛ : isSet (EnumSet A)
-```
+````

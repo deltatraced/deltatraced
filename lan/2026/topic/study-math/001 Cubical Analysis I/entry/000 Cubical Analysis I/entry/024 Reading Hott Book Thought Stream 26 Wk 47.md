@@ -2,11 +2,11 @@
 context_type: entry
 ---
 
-Parent: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I]]
+Parent: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I](../000%20Cubical%20Analysis%20I.md)
 
-Spawned by: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/023 Reading HoTT Book Thought Stream]]
+Spawned by: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/023 Reading HoTT Book Thought Stream](023%20Reading%20HoTT%20Book%20Thought%20Stream.md)
 
-Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/023 Reading HoTT Book Thought Stream#^spawn-entry-1f9077|^spawn-entry-1f9077]]
+Spawned in: [^spawn-entry-1f9077](023%20Reading%20HoTT%20Book%20Thought%20Stream.md#spawn-entry-1f9077)
 
 # Journal
 
@@ -24,18 +24,19 @@ They read sum types `Σ` as "there exists". I usually think of them as the type 
 
 Take this example:
 
-```haskell
+````haskell
 _≤ℕ_ : (a b : ℕ) → Type ℓ-zerosometimes
 a ≤ℕ b = Σ[ c ∈ ℕ ] (b ≡ a +ℕ c)
-```
+````
 
-I read this as 
-1. "fix the natural numbers a b, there exists a natural number c such that b is equal to a plus c" 
-2. And also, "a definition indexed by a and b for the examples c satisfying that b is equal to a plus c."
+I read this as
+
+1. "fix the natural numbers a b, there exists a natural number c such that b is equal to a plus c"
+1. And also, "a definition indexed by a and b for the examples c satisfying that b is equal to a plus c."
 
 (1) is phrased with emphasis on it being a proposition, but we know that examples are not necessarily propositions. This is why we sometimes need to use propositional truncation on them. For example like here in the definition of surjection:
 
-```haskell
+````haskell
 module _
   {ℓ₁ ℓ₂ : Level}
   {A : Type ℓ₁}
@@ -43,13 +44,14 @@ module _
   where
     isSurjection : (f : A → B) → Type (ℓ-max ℓ₁ ℓ₂)
     isSurjection f = (b : B) → ∃ (fiber f b)
-```
+````
 
 Now you can read this as
-1. `isSurjection: for any b of type B, there merely exists a fiber of f over b`
-2. `isSurjection: for any b of type B, there exists at least one fiber of f over b`
 
-```haskell
+1. `isSurjection: for any b of type B, there merely exists a fiber of f over b`
+1. `isSurjection: for any b of type B, there exists at least one fiber of f over b`
+
+````haskell
 module _
   {ℓ₁ ℓ₂ : Level}
   {A : Type ℓ₁}
@@ -57,7 +59,7 @@ module _
   where
     fiber : (f : A → B) → (b : B) → Type (ℓ-max ℓ₁ ℓ₂)
     fiber f b = Σ[ a ∈ A ] (b ≡ f a)
-```
+````
 
 Fiber itself is also the type of examples `a` satisfying that `f` sends `a` to `b`.
 
@@ -69,14 +71,14 @@ Importantly, we can also read sum types as subtypes when the second component is
 
 Also their notation is a bit hard to write here. We'll try to just use agda notation as we follow along this book.
 
-![[Pasted image 20261120233334.png]]
+![Pasted image 20261120233334.png](../../../../../../../../attachments/Pasted%20image%2020261120233334.png)
 
 For example the above can be stated using dependant pairs (sum types) and just telescopes without pi types:
 
-```haskell
+````haskell
 Iso(A, B) = Σ[ f ∈ A → B ] Σ[ g ∈ B → A ] (((a : A) → g(f(a)) ≡ a) ×
                                            ((b : B) → f(g(b)) ≡ b))
-```
+````
 
 So this is the type of examples `f g` satisfying section and retract.
 
@@ -118,16 +120,16 @@ Also, whatever follows through unfolding and refolding of definitions, and appli
 
 They write `f(x) :≡ x²` to state the judgement that f of x is definitionally equal to x squared. Then they reserve = for identity types. We'll do as was our convention with CQTS. `≡` for (path) propositional equality, and = is the definitional, which we create definitions in agda.
 
-```haskell
+````haskell
 f : ℕ → ℕ
 f x = x²
-```
+````
 
 2026-11-21 Wk 47 Sat - 09:13 +03:00
 
 https://hott.github.io/book/hott-online-82-g578b85c.pdf pg 20
 
-Judgements require assumptions, which are prior judgements. This is like the telescope in cubical agda, and also `module` parameters. `f : (a : A) → (P : A → Type) → P a ` For example this is a map from `(a : A)` to a definition indexed by `a`: `P a`.  Recall that just like defining (stating two things are definitionally equal) is a judgment, we also had typing judgments, like `a : A`. 
+Judgements require assumptions, which are prior judgements. This is like the telescope in cubical agda, and also `module` parameters. `f : (a : A) → (P : A → Type) → P a ` For example this is a map from `(a : A)` to a definition indexed by `a`: `P a`.  Recall that just like defining (stating two things are definitionally equal) is a judgment, we also had typing judgments, like `a : A`.
 
 Here the typing judgement on `f` depends on prior assumptions, ie prior judgements in the context. We needed a typing judgement for `a : A`, and `P` needed `a : A` also to be stated, and so on. This is called the context. In agda I think we refer to it as the telescope (I think because each part of the telescope can depend on the next)
 
@@ -145,10 +147,11 @@ https://hott.github.io/book/hott-online-82-g578b85c.pdf pg 25
 
 They do use `≡` for judgemental equality, and `:≡` for defining here.
 
-Let's make it so if we're defining, we do = as usual. And if we need to state judgemental equality without defining, let's use `＝` instead. So, 
-- `f x = x²` gives us that `f` is defined as `λ x → x²`. And therefore of course it's also judgementally equal to it.
-- But `1 + 1 ＝ 2` only tells us that `1 + 1` is judgementally equal to 2, and with no definition clause.
-- And of course `1 + 1 ≡ 2` is a proposition, using propositional equality `≡`.
+Let's make it so if we're defining, we do = as usual. And if we need to state judgemental equality without defining, let's use `＝` instead. So,
+
+* `f x = x²` gives us that `f` is defined as `λ x → x²`. And therefore of course it's also judgementally equal to it.
+* But `1 + 1 ＝ 2` only tells us that `1 + 1` is judgementally equal to 2, and with no definition clause.
+* And of course `1 + 1 ≡ 2` is a proposition, using propositional equality `≡`.
 
 --/
 
@@ -158,17 +161,17 @@ https://hott.github.io/book/hott-online-82-g578b85c.pdf pg 25
 
 Hmm... they mention that there is no universe big enough to contain `λ(i:ℕ).Uᵢ`. Is that different from this? We can do this fine in cubical agda:
 
-```haskell
+````haskell
 h0 : (ℓ : Level) → Type ℓ
 h0 ℓ = Lift ℓ ⊤
-```
+````
 
 But I assume they mean a type containing all universe levels. for Example:
 
-```haskell
+````haskell
 h1 : Typeω
 h1 = (ℓ : Level) → Type ℓ
-```
+````
 
 This is of type `Typeω₀`. We have `Typeω₁, Typeω₂` and so on too.
 
@@ -184,7 +187,7 @@ They call the process to rename bound variables to ensure they are unique when d
 
 https://hott.github.io/book/hott-online-82-g578b85c.pdf pg 25
 
-elements of type `Fin n` can be written as `0ₙ , 1ₙ , 2ₙ , ⋯ , (n - 1)ₙ`. So we can readily see that `Fin 0` has no elements, since there's no `-1` to be given in the nth position. and `Fin 1` has only `0₁`. 
+elements of type `Fin n` can be written as `0ₙ , 1ₙ , 2ₙ , ⋯ , (n - 1)ₙ`. So we can readily see that `Fin 0` has no elements, since there's no `-1` to be given in the nth position. and `Fin 1` has only `0₁`.
 
 2026-11-22 Wk 47 Sun - 23:49 +03:00
 
@@ -192,54 +195,55 @@ https://hott.github.io/book/hott-online-82-g578b85c.pdf pg 39
 
 When specifying a type former, there are some rules we need to clarify about them:
 
-1. formation rules: 
-	These tell us when we can form the new type resultant from the type former. 
-	
-	For example given typing judgements `A : Type` and `B : Type` we have the typing judgment `A × B : Type`.
+1. formation rules:
+   These tell us when we can form the new type resultant from the type former.
+   
+   For example given typing judgements `A : Type` and `B : Type` we have the typing judgment `A × B : Type`.
+
 1. introduction rules:
-	These tell us how we can construct elements of the new type.
+   These tell us how we can construct elements of the new type.
+   
+   So assuming `a : A` and `b : B`, we have the constructor `_,_`. So: `a , b : A × B`.
 
-    So assuming `a : A` and `b : B`, we have the constructor `_,_`. So: `a , b : A × B`.
-2. elimination rules:
-	These tell us how to use/consume the type. In the sense that we can make maps out of it which make use of all its structure.
+1. elimination rules:
+   These tell us how to use/consume the type. In the sense that we can make maps out of it which make use of all its structure.
+   
+   So for `t : A × B`, we have
+   
+   1. fst : A × B → A
+   1. snd : A × B → B
+   So we can consume `t : A × B` by applying it to `fst` or `snd`, so: `fst t` and `snd t`.
 
-	So for `t : A × B`, we have
-    
-    1. fst : A × B → A
-    2. snd : A × B → B
+1. computation rules:
+   The computation rules define the behavior of the eliminated values of our type.
+   
+   `fst t` alone eliminates `t`, but it doesn't yet tell us what `fst t` does.
+   
+   ````
+   1. fst : A × B → A
+      fst t @ (a , b) = a
+   2. snd : A × B → B
+      snd t @ (a , b) = b
+   ````
+   
+   So now we can see that `fst (a , b) ＝ a`. and `snd (a , b) ＝ b`. Computational rules give us what elimintators definitionally reduce to.
+   
+   For functions, application is the reduction rule, and substitution (with alpha conversion) would be the computational rule.
+   
+   Computation rule is also known as beta reduction.
 
-    So we can consume `t : A × B` by applying it to `fst` or `snd`, so: `fst t` and `snd t`.
-3. computation rules:
-	The computation rules define the behavior of the eliminated values of our type.
-
-    `fst t` alone eliminates `t`, but it doesn't yet tell us what `fst t` does.
-
-    ```
-    1. fst : A × B → A
-       fst t @ (a , b) = a
-    2. snd : A × B → B
-       snd t @ (a , b) = b
-    ```
-
-    So now we can see that `fst (a , b) ＝ a`. and `snd (a , b) ＝ b`. Computational rules give us what elimintators definitionally reduce to.
-
-    For functions, application is the reduction rule, and substitution (with alpha conversion) would be the computational rule.
-
-	Computation rule is also known as beta reduction.
-
-4. (optional) uniqueness principle:
+1. (optional) uniqueness principle:
    Shows that some applications of our maps into and out of the type preserve it .
-
+   
    For functions, we know that `f ＝ λ x → f x`.
-
+   
    For product types, `(t : A × B) → t ＝ (fst t , snd t)`. Nothing changes if we deconstruct and reconstruct the pair.
    
    These are judgamental equalities, sometimes there will also be propositional uniqueness principles.
 
+The book instead adds a reduction rule for *×* for currying, then derives the projection reductions through a recursion principle for pairs.
 
-The book instead adds a reduction rule for _×_ for currying, then derives the projection reductions through a recursion principle for pairs.
-
-```
+````
 _×_-curry-elim : (f : A → B → C) → A × B → C
 _×_-curry-elim f (a , b) = f a b
-```
+````

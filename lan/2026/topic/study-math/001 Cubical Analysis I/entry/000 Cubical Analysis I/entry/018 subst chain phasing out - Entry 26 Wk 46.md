@@ -2,11 +2,11 @@
 context_type: entry
 ---
 
-Parent: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I]]
+Parent: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I](../000%20Cubical%20Analysis%20I.md)
 
-Spawned by: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/016 Cubical Analysis I Thought Stream 26 Wk 46]]
+Spawned by: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/016 Cubical Analysis I Thought Stream 26 Wk 46](016%20Cubical%20Analysis%20I%20Thought%20Stream%2026%20Wk%2046.md)
 
-Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/016 Cubical Analysis I Thought Stream 26 Wk 46#^spawn-entry-ec0602|^spawn-entry-ec0602]]
+Spawned in: [^spawn-entry-ec0602](016%20Cubical%20Analysis%20I%20Thought%20Stream%2026%20Wk%2046.md#spawn-entry-ec0602)
 
 # Journal
 
@@ -16,7 +16,7 @@ So subst chains in some cases can just be replaced by path composition syntax in
 
 We've been preferring to write equivalences between lines rather than equalities. Here's one restriction with equalities:
 
-```haskell
+````haskell
 module _
   {ℓ₁ ℓ₂ : Level}
   {A : Type ℓ₁}
@@ -28,18 +28,18 @@ module _
       → (f a₀ ≡ f a₁)
       ≡ (a₀ ≡ a₁)
     test = {!!}
-```
+````
 
 This will fail, due to universe levels of `B` and `A` differing, and equality requires points in the same universe level. Equivalence here would not fail.
 
--
+* 
 
-```haskell
+````haskell
 ─ℤ-swapSidesAndFlip-r :
     (a b c : ℤ)
   → (a ─ℤ b ≡ c)
   ≡ (a ≡ c +ℤ b)
-```
+````
 
 But there are definitions like this that can be directly derived as a path composition. I guess we can keep the convention of using equivalence by default, and just use `au` here to try to avoid duplication in proof writing.
 
@@ -49,7 +49,7 @@ But even in writing these, they would require that we're in the same universe le
 
 As long as we accept that the definitions live in the same universe, we can just give a path in that universe of points themselves being definitions.
 
-```haskell
+````haskell
 module _
   {ℓ : Level}
   {A B : Type ℓ}
@@ -59,9 +59,9 @@ module _
 
     transport-in-r : B → (A ≡ B) → A
     transport-in-r b p = transport (sym p) b
-```
+````
 
-```haskell
+````haskell
     to' : 
         (a b c : ℤ)
       → (a ─ℤ b ≡ c)
@@ -76,19 +76,19 @@ module _
         ≡⟨ {!!} ⟩
       (a ≡ c +ℤ b)
         ∎
-```
+````
 
 Anyway this means in a vast majority of the use cases of subst chains we've used, there was an alternative way, using fewer syntax we already had.
 
-subst chains compute down to up, path composition up to down, so it brought some confusion in convention. We've mostly used subst chains in cases where complexity of proofs can be ignored, because the proofs are propositions. But in situations where we will need to simplify the proofs themselves, using path composition also has the advantage because it can be rewritten in terms of just path composition directly without the syntax. 
+subst chains compute down to up, path composition up to down, so it brought some confusion in convention. We've mostly used subst chains in cases where complexity of proofs can be ignored, because the proofs are propositions. But in situations where we will need to simplify the proofs themselves, using path composition also has the advantage because it can be rewritten in terms of just path composition directly without the syntax.
 
 subst-chains as implemented *always* require target specification. Here this can be omitted. We don't need to do a `(λ s → s)`, since that's just a no-op `ap` here.
 
-So now it's unclear why we would use subst chains. It is the case that subst is universe polymorphic, while transport is not, so perhaps in such a scenario it might be useful, but I don't think I have encountered this issue yet. 
+So now it's unclear why we would use subst chains. It is the case that subst is universe polymorphic, while transport is not, so perhaps in such a scenario it might be useful, but I don't think I have encountered this issue yet.
 
 This is the subst-chain syntax as of this writing:
 
-```haskell
+````haskell
 -- Let's get some syntax for chaining `subst`.
 
 _ = step-≡
@@ -148,7 +148,7 @@ module _ where private
       subst⟨ sym (+ℕ-idr a) ⟩
     (a ≡ b) →subst
       a≡b
-```
+````
 
 2026-11-14 Wk 46 Sat - 22:31 +03:00
 
@@ -158,9 +158,9 @@ The above is put here for reference. We will phase out this syntax and just use 
 
 This phasing out will deprecate
 
-- [[009 Subst template strategy entry 26 wk 45 - Latest - Deprecated]]
-- [[010 Subst path obligations and direction of information flow entry 26 wk 45 - Deprecated]]
-- [[019 Direction of construction comments entry 26 wk 45 - v1 - Deprecated]]
+* [009 Subst template strategy entry 26 wk 45 - Latest - Deprecated](009%20Subst%20template%20strategy%20entry%2026%20wk%2045%20-%20Latest%20-%20Deprecated.md)
+* [010 Subst path obligations and direction of information flow entry 26 wk 45 - Deprecated](010%20Subst%20path%20obligations%20and%20direction%20of%20information%20flow%20entry%2026%20wk%2045%20-%20Deprecated.md)
+* [019 Direction of construction comments entry 26 wk 45 - v1 - Deprecated](019%20Direction%20of%20construction%20comments%20entry%2026%20wk%2045%20-%20v1%20-%20Deprecated.md)
 
 2026-11-14 Wk 46 Sat - 22:51 +03:00
 
@@ -170,7 +170,7 @@ If the thing can be built directly by path composition, then we can prefer `≡`
 
 For example like in here:
 
-```haskell
+````haskell
 module _
   {ℓ₁ ℓ₂ : Level}
   {A : Type ℓ₁}
@@ -193,7 +193,7 @@ module _
 
         inv : (a₀ ≡ a₁) → (f a₀ ≡ f a₁)
         inv p = ap f p
-```
+````
 
 We can also offer a `≃` version for a `≡` version, since `≃` is treated as the primary thing we look for when we search theorems that relate lines (/paths) rather than points, although this is also redundant, since we can just use `au` ourselves.
 
@@ -203,14 +203,14 @@ We'll flip all theorems that use `≃` but ultimately build the whole thing with
 
 Just gonna have `transport-in` which is `transport-in-l`. I don't think I intend to use it the other way. We can just sym the path then. Just like `transport` also picks a favorite direction of the left anyway.
 
-Since we think of it like a module bolted on top of the path, we can also call it `transport-using`. 
+Since we think of it like a module bolted on top of the path, we can also call it `transport-using`.
 
 2026-11-15 Wk 46 Sun - 02:56 +03:00
 
 Okay we should be good now, all subst chain syntax has been removed and replaced. Thankfully vim macros helped a lot with automating this refactor.
 
-```sh
+````sh
 # in /home/lan/src/cloned/cb/lan22h-experiments/problems-mkn
 $ git commit
 [main 58634fe] tt-analysis-I: Replace all subst chains
-```
+````

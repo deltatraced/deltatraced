@@ -1,5 +1,5 @@
 ---
-writes: "[[lan/archived/2026-05-21_2026/portfolio/resume/Computer Engineer (Resume)]]"
+writes: '[[lan/archived/2026-05-21_2026/portfolio/resume/Computer Engineer (Resume)]]'
 status: pend
 ---
 

@@ -3,11 +3,11 @@ context_type: task
 status: done
 ---
 
-Parent: [[008 dotfiles config]]
+Parent: [008 dotfiles config](../008%20dotfiles%20config.md)
 
-Spawned by: [[008 dotfiles config]]
+Spawned by: [008 dotfiles config](../008%20dotfiles%20config.md)
 
-Spawned in: [[008 dotfiles config#^spawn-task-ee7529|^spawn-task-ee7529]]
+Spawned in: [^spawn-task-ee7529](../008%20dotfiles%20config.md#spawn-task-ee7529)
 
 # Journal
 
@@ -15,7 +15,7 @@ Spawned in: [[008 dotfiles config#^spawn-task-ee7529|^spawn-task-ee7529]]
 
 So far I have this:
 
-```sh
+````sh
 # in /home/lan/src/cloned/cb/lan22h/dotfiles/etc/bash/.config.d/gh/junegunn/fzf/config.sh
 
 if $(has_keyword "$MOD_USE" "rg"); then
@@ -36,13 +36,13 @@ if $(has_keyword "$MOD_USE" "rg"); then
         nvim -q <(echo "$res")
     }
 fi
-```
+````
 
 which works alright, if we don't need preview.
 
 My old vimrc config used to be able to do this. It was based off of `junegunn/fzf.vim`:
 
-```vimrc
+````vimrc
 nmap !g :call SaveToJumplistIfOK("Rg")<cr>
 
 function SaveToJumplistIfOK(command)
@@ -56,10 +56,10 @@ function SaveToJumplistIfOK(command)
 
   call ConsumeSaveToJumplistOnError()
 endfunction
-```
+````
 
-- The `:Rg` command is at https://github.com/junegunn/fzf.vim/blob/fe5f1fd45418c1a4d905f44a59357008058cc789/plugin/fzf.vim#L63
-- $\to$ which uses `fzf#vim#with_preview`: https://github.com/junegunn/fzf.vim/blob/fe5f1fd45418c1a4d905f44a59357008058cc789/autoload/fzf/vim.vim#L165
+* The `:Rg` command is at https://github.com/junegunn/fzf.vim/blob/fe5f1fd45418c1a4d905f44a59357008058cc789/plugin/fzf.vim#L63
+* $\to$ which uses `fzf#vim#with_preview`: https://github.com/junegunn/fzf.vim/blob/fe5f1fd45418c1a4d905f44a59357008058cc789/autoload/fzf/vim.vim#L165
 
 Oh the same `Ctrl-/` works in vim with https://github.com/ibhagwan/fzf-lua!
 

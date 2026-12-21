@@ -3,11 +3,11 @@ context_type: issue
 status: done
 ---
 
-Parent: [[lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes]]
+Parent: [lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes](../003%20Show%20auto%20backlinks%20when%20converting%20obsidian%20notes.md)
 
-Spawned by: [[lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes]]
+Spawned by: [lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes](../003%20Show%20auto%20backlinks%20when%20converting%20obsidian%20notes.md)
 
-Spawned in: [[lan/2026/proj/003-clusterline-md/entry/003 Show auto backlinks when converting obsidian notes/003 Show auto backlinks when converting obsidian notes#^spawn-issue-689a6f|^spawn-issue-689a6f]]
+Spawned in: [^spawn-issue-689a6f](../003%20Show%20auto%20backlinks%20when%20converting%20obsidian%20notes.md#spawn-issue-689a6f)
 
 # Journal
 

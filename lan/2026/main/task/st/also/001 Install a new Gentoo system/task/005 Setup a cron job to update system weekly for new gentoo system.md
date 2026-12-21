@@ -3,11 +3,11 @@ context_type: task
 status: todo
 ---
 
-Parent: [[001 Install a new Gentoo system]]
+Parent: [001 Install a new Gentoo system](../001%20Install%20a%20new%20Gentoo%20system.md)
 
-Spawned by: [[001 Install a new Gentoo system]]
+Spawned by: [001 Install a new Gentoo system](../001%20Install%20a%20new%20Gentoo%20system.md)
 
-Spawned in: [[001 Install a new Gentoo system#^spawn-task-7c1d07|^spawn-task-7c1d07]]
+Spawned in: [^spawn-task-7c1d07](../001%20Install%20a%20new%20Gentoo%20system.md#spawn-task-7c1d07)
 
 # Journal
 

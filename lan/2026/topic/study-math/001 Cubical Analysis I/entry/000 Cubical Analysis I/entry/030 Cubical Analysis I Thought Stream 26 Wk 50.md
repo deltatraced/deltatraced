@@ -2,15 +2,15 @@
 context_type: entry
 ---
 
-Parent: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I]]
+Parent: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I](../000%20Cubical%20Analysis%20I.md)
 
-Spawned by: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/000 Cubical Analysis I Thought Stream]]
+Spawned by: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/000 Cubical Analysis I Thought Stream](000%20Cubical%20Analysis%20I%20Thought%20Stream.md)
 
-Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/000 Cubical Analysis I Thought Stream#^spawn-entry-83311c|^spawn-entry-83311c]]
+Spawned in: [^spawn-entry-83311c](000%20Cubical%20Analysis%20I%20Thought%20Stream.md#spawn-entry-83311c)
 
-Prev: [[029 Cubical Analysis I Thought Stream 26 Wk 49]]
+Prev: [029 Cubical Analysis I Thought Stream 26 Wk 49](029%20Cubical%20Analysis%20I%20Thought%20Stream%2026%20Wk%2049.md)
 
-Next: [[032 Cubical Analysis I Thought Stream 26 Wk 51]]
+Next: [032 Cubical Analysis I Thought Stream 26 Wk 51](032%20Cubical%20Analysis%20I%20Thought%20Stream%2026%20Wk%2051.md)
 
 # Journal
 
@@ -24,7 +24,7 @@ https://1lab.dev/1Lab.Path.html#dependent-paths Here they have typing judgments 
 
 They also wrote that a square can be understood as the identification of path composites, which is a cool way to think about it:
 
-```
+````
     --           s  
     --      a — — — > b
     --      ^         ^          ^
@@ -32,14 +32,15 @@ They also wrote that a square can be understood as the identification of path co
     --      |         |          . — >
     --      a — — — > b           i
     --           q  
-```
+````
 
 So here, we're intuitively identifying `p ∙ s` and `q ∙ r`, as they both
 exit the same source and terminate in the same sink!
 
 Their choice of orientation of the square, and the order is also different from what I and the CQTS course did. our Square is `p-r-s-q` rather than `p-q-s-r`, and oriented such that the source is the bottom left corner and the sink is the top-right, rather than top-left and bottom-right, though this choice comes down to convention.
 
-> ([f](https://1lab.dev/1Lab.Path.html#21722) : ∀ [x](https://1lab.dev/1Lab.Path.html#21728) → [B](https://1lab.dev/1Lab.Path.html#21699) [x](https://1lab.dev/1Lab.Path.html#21728))
+ > 
+ > ([f](https://1lab.dev/1Lab.Path.html#21722) : ∀ [x](https://1lab.dev/1Lab.Path.html#21728) → [B](https://1lab.dev/1Lab.Path.html#21699) [x](https://1lab.dev/1Lab.Path.html#21728))
 
 I think they use `∀` here so they don't have to write the type of `x`, as it can be inferred by `B x` to be `A`. I though before this was used as convention when working with propositions.
 
@@ -63,11 +64,11 @@ I think the first objection to strictifying here seems to be that it makes worki
 
 But the second objection is that there is a performance cost, because with strictifying, the type checker needs to start checking whether two categories are equal component-wise, and they can get really big.
 
-Anyway I bring this up since I am looking at HoTT book's definition of precategory and seeing the decisions 1lab made. 
+Anyway I bring this up since I am looking at HoTT book's definition of precategory and seeing the decisions 1lab made.
 
 2026-12-11 Wk 50 Fri - 03:21 +03:00
 
-```haskell
+````haskell
 module _ where
   open Precategory
 
@@ -86,13 +87,13 @@ module _ where
           (hab : A .Hom a b)
         → isProp (isIsomorphism hab)
       isProp-Precategory-isIsomorphism hab = {!!}
-```
+````
 
 Did not know I could open modules in other modules and match their implicit arguments until I tried it here.
 
 2026-12-11 Wk 50 Fri - 07:00 +03:00
 
-```haskell
+````haskell
 module _ where
   open Precategory
 
@@ -127,34 +128,34 @@ module _ where
       open Precategory-isIsomorphism {A = A}
 
       _ = isIsomorphism.new -- error
-```
+````
 
 I expected this would work. since I'm opening the `Precategory-isIsomorphism` module, the names inside it, like `isIsomorphism` and consequently `isIsomorphism.new` would be available.
 
-Instead we have 
+Instead we have
 
-```haskell
+````haskell
       _ = Precategory-isIsomorphism.new -- yellow
 
       open Precategory-isIsomorphism {A = A}
 
       _ = isIsomorphism
       _ = new -- yellow
-```
+````
 
 But the fields do behave as expected:
 
-```haskell
+````haskell
       open Precategory-isIsomorphism {A = A}
 
       _ = isIsomorphism.invl
-```
+````
 
 I'm gonna call the constructor `isIsomorphism-new`. We should change our constructors to follow this new convention, namely `RecordName-new`.  Not `newRecordName` and `new-|SomeRecordName|`.
 
 This way it's consistent with the longer names like `isIsomorphism.invl`.
 
-We also want to be able to change each match in order to ensure everything is visually fine. 
+We also want to be able to change each match in order to ensure everything is visually fine.
 
 I added a script so we can do `$(git root)/tools/agda-replace.sh "newEquiv" "Equiv-new"`.
 
@@ -165,11 +166,11 @@ The replacing can be done in neo-vim too with `cdo %s/newEquiv/Equiv-new/gc` (ht
 
 2026-12-11 Wk 50 Fri - 08:20 +03:00
 
-Spawn [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/031 Replacing a phrase in all agda projects - Partial Attempts - Entry 26 Wk 50]] ^spawn-entry-9f7f22
+Spawn [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/031 Replacing a phrase in all agda projects - Partial Attempts - Entry 26 Wk 50](031%20Replacing%20a%20phrase%20in%20all%20agda%20projects%20-%20Partial%20Attempts%20-%20Entry%2026%20Wk%2050.md) ^spawn-entry-9f7f22
 
 2026-12-11 Wk 50 Fri - 08:45 +03:00
 
-```sh
+````sh
 # in /home/lan/src/cloned/cb/lan22h-experiments/problems-mkn
 ./tools/agda-replace-word.sh "newIsEquiv" "IsEquiv-new"
 ./tools/agda-replace-word.sh "newHasRetract" "HasRetract-new"
@@ -187,11 +188,11 @@ Spawn [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analy
 ./tools/agda-replace-word.sh "new-isSetoidEquivalenceRelation" "isSetoidEquivalenceRelation-new"
 ./tools/agda-replace-word.sh "newℤ─ₛ" "ℤ─ₛ-new"
 ./tools/agda-replace-word.sh "new-/ₛ-isEquiv" "/ₛ-isEquiv-new"
-```
+````
 
 2026-12-12 Wk 50 Sat - 11:29 +03:00
 
-```haskell
+````haskell
 {-
 [book] Example 9.1.5: The Set precategory
 -}
@@ -210,18 +211,19 @@ module _
     Precat-Set .idr = {!!}
     Precat-Set .idl = {!!}
     Precat-Set .∘c-assoc = {!!}
-```
+````
 
-I first attempted to implement the precategory `Set` this way, but apparently 1lab does it through a notion of an `n-type`: 
-- https://1lab.dev/Cat.Base.html#precategories
-- -> https://1lab.dev/1Lab.HLevel.Universe.html#6022
-- -> https://1lab.dev/1Lab.HLevel.Universe.html#3585
+I first attempted to implement the precategory `Set` this way, but apparently 1lab does it through a notion of an `n-type`:
+
+* https://1lab.dev/Cat.Base.html#precategories
+* -> https://1lab.dev/1Lab.HLevel.Universe.html#6022
+* -> https://1lab.dev/1Lab.HLevel.Universe.html#3585
 
 This is like the type I've used, but general and variable over any h-level.
 
 2026-12-13 Wk 50 Sun - 09:11 +03:00
 
-```haskell
+````haskell
 record n-Type (ℓ : Level) (n : ℕ) : Type (ℓ-suc ℓ) where
   no-eta-equality
   constructor n-Type-new
@@ -232,9 +234,9 @@ record n-Type (ℓ : Level) (n : ℕ) : Type (ℓ-suc ℓ) where
 fro-to : to hasRetract inv
 fro-to (n-Type-new ty trunc) = ?
 --     ~~~~~~~~~~~~~~~~~~~~~ error
-```
+````
 
-```
+````
 /home/lan/src/cloned/cb/lan22h-experiments/problems-mkn/idea/book/ias-ufp/g-hott-book/hott-book/src/hott-book-wip.agda:375.17-36: error: [SplitError.SplitOnNonEtaRecord]
 Pattern matching on no-eta record type n-Type
 (defined at /home/lan/src/cloned/cb/lan22h-experiments/problems-mkn/idea/book/ias-ufp/g-hott-book/hott-book/src/hott-book-wip.agda:341.8-14)
@@ -242,13 +244,13 @@ is not allowed
 (to activate, add declaration `pattern` to record definition)
 when checking that the pattern n-Type-new ty trunc has type
 n-Type ℓ n
-```
+````
 
 Right, because `no-eta-equality` absolves the type checker from component-wise strict equality checking and only *name* checking, I guess this results in us losing the ability to deconstruct that record with a constructor.
 
 But it apparently allows it if you additionally add the `pattern` deceleration to the record:
 
-```haskell
+````haskell
 record n-Type (ℓ : Level) (n : ℕ) : Type (ℓ-suc ℓ) where
   no-eta-equality
   pattern
@@ -256,12 +258,12 @@ record n-Type (ℓ : Level) (n : ℕ) : Type (ℓ-suc ℓ) where
   field
     ty : Type ℓ
     trunc : isHLevel n ty
-```
+````
 
 In that instance, we could use path lifting instead (i.e. putting i into context):
 
-```haskell
+````haskell
 fro-to : to hasRetract inv
 fro-to a i .n-Type.ty = a .n-Type.ty
 fro-to a i .n-Type.trunc = a .n-Type.trunc
-```
+````

@@ -2,11 +2,11 @@
 context_type: entry
 ---
 
-Parent: [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/001 Mikan Problem Attempt Entries]]
+Parent: [lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/001 Mikan Problem Attempt Entries](../001%20Mikan%20Problem%20Attempt%20Entries.md)
 
-Spawned by: [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/005 Errata 003 Mikan Problem Attempt Entry ≤ℕ-inequal-+ℕ-l-≃]]
+Spawned by: [lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/005 Errata 003 Mikan Problem Attempt Entry ≤ℕ-inequal-+ℕ-l-≃](005%20Errata%20003%20Mikan%20Problem%20Attempt%20Entry%20%E2%89%A4%E2%84%95-inequal-+%E2%84%95-l-%E2%89%83.md)
 
-Spawned in: [[lan/2026/topic/study-math/002 Mikan Problem Entries/entry/001 Mikan Problem Attempt Entries/entry/005 Errata 003 Mikan Problem Attempt Entry ≤ℕ-inequal-+ℕ-l-≃#^spawn-entry-470def|^spawn-entry-470def]]
+Spawned in: [^spawn-entry-470def](005%20Errata%20003%20Mikan%20Problem%20Attempt%20Entry%20%E2%89%A4%E2%84%95-inequal-+%E2%84%95-l-%E2%89%83.md#spawn-entry-470def)
 
 # What?
 
@@ -22,7 +22,7 @@ The fix is to weaken this theorem, solving only `≤ℕ-inequal-+ℕ-l` and not 
 
 We're going to explain how we solved the `to` part of this problem:
 
-```haskell
+````haskell
 ≤ℕ-inequal-+ℕ-l-≃ :
   (a b c d : ℕ)
   → (a ≤ℕ b)
@@ -43,7 +43,7 @@ We're going to explain how we solved the `to` part of this problem:
 
     inv : (a b c d : ℕ) → (a ≤ℕ b) → ((a +ℕ c) ≤ℕ (b +ℕ d)) → (c ≤ℕ d) 
     inv a b c d a≤b a+c≤b+d = {!!}
-```
+````
 
 Here we can temporarily use a bogus value, like `99`, to see the shape of the condition we must satisfy in `to a b c d a≤b c≤d .snd`. I'll comment out that witness proof, and it will be used below in `.snd` once it is put in a clearly corresponding way, then that `w` is the value that should go in `.fst`. In this case we can't make it directly correspond to anything, so it hints to us that we should also unpack `a≤b` and `c≤d`.The explanation given below only concerns `to`, which does have a solution, but it should be corrected somewhere else. It will be left as is here.
 
@@ -51,7 +51,7 @@ We unpack `a≤b` to `(v-a≤b , p-a≤b)`, the value that when added to a gives
 
 Then with some manipulation, we finally correspond the witness `w`:
 
-```haskell
+````haskell
         witness : (w : ℕ) → b +ℕ d ≡ a +ℕ c +ℕ w
         witness w =
           b +ℕ d
@@ -74,44 +74,44 @@ Then with some manipulation, we finally correspond the witness `w`:
             ≡⟨ {!!} ⟩ -- ↑
           a +ℕ c +ℕ w
             ∎
-```
+````
 
 Here we can see that we can replace `w` with `(v-a≤b +ℕ v-c≤d)` and everything else would be the same, so it's directly corresponding. We leave a comment that `w` corresponds to indicate the strategy, as we will leave this commented out later.
 
-```haskell
+````haskell
           a +ℕ (v-a≤b +ℕ v-c≤d) +ℕ c
             ≡⟨ {- w corresponds -} {!!} ⟩ -- ↕
           a +ℕ w +ℕ c
-```
+````
 
 By the way, I put arrows. The explanation given below only concerns `to`, which does have a solution, but it should be corrected somewhere else. It will be left as is here.
 
-```
+````
           b +ℕ d
             ≡⟨ {!!} ⟩ -- ↓
           a +ℕ v-a≤b +ℕ d
-```
+````
 
 means that we started with `b +ℕ d`, then I constructed a new term `a +ℕ v-a≤b +ℕ d` from it for my goal.
 
 Similarly,
 
-```
+````
           a +ℕ (c +ℕ w)
             ≡⟨ {- w corresponds -} {!!} ⟩ -- ↕
           a +ℕ c +ℕ w
             ∎
-```
+````
 
 I started with `a +ℕ c +ℕ w`, and then made a new term `a +ℕ (c +ℕ w)` to reach my goal. So the arrow implies the direction of constructing new terms, with the ends of the path composition chain being supplied to us by the goal.
 
-```haskell
+````haskell
           a +ℕ (v-a≤b +ℕ v-c≤d) +ℕ c
             ≡⟨ {!!} ⟩ -- ↕
           a +ℕ w +ℕ c
-```
+````
 
-Here we use `↕` to indicate that it we're neither building from above nor below, but meeting in the middle, so all that's left is to fill in a path. 
+Here we use `↕` to indicate that it we're neither building from above nor below, but meeting in the middle, so all that's left is to fill in a path.
 
 I guess if someone is used to reading double arrow as the AND of both directions it might sound weird, like we're building both from above and from below. But since this doesn't make sense here, this interpretation of it is better: We're filling in the middle path, and that's it, rather than using the path as a means to construct a new term.
 
@@ -119,7 +119,7 @@ Okay continuing with the witness proof, I will comment it out in the code to ind
 
 Here is our full witness proof, up until `w` corresponds and we leave that part alone.
 
-```haskell
+````haskell
     to : (a b c d : ℕ) → (a ≤ℕ b) → (c ≤ℕ d) → ((a +ℕ c) ≤ℕ (b +ℕ d))
     to a b c d (v-a≤b , p-a≤b) (v-c≤d , p-c≤d) .fst = 99
       where
@@ -145,11 +145,11 @@ Here is our full witness proof, up until `w` corresponds and we leave that part 
             ≡⟨ +ℕ-assoc a c w ⟩ -- ↑
           a +ℕ c +ℕ w
             ∎
-```
+````
 
 Now we fill in the corresponding term for the witness and comment out the solution:
 
-```haskell
+````haskell
     to : (a b c d : ℕ) → (a ≤ℕ b) → (c ≤ℕ d) → ((a +ℕ c) ≤ℕ (b +ℕ d))
     to a b c d (v-a≤b , p-a≤b) (v-c≤d , p-c≤d) .fst = v-a≤b +ℕ v-c≤d
       -- where
@@ -176,32 +176,32 @@ Now we fill in the corresponding term for the witness and comment out the soluti
       --     a +ℕ c +ℕ w
       --       ∎
 
-```
+````
 
 I replaced `{!!}` with `?` for the path in the corresponding comment hole. This is mostly because I grep for `{!!}` in the files.
 
-```haskell
+````haskell
     to a b c d a≤b c≤d .snd = {!!} -- Goal
 	
 -- Goal: b +ℕ d ≡ a +ℕ c +ℕ (a≤b .fst +ℕ c≤d .fst)
-```
+````
 
 Now our goal for the second component largerly mirrors the first, so we can copy it in, and substituting `w` for the new term we have.
 
-```haskell
+````haskell
     to a b c d a≤b c≤d .snd =The explanation given below only concerns `to`, which does have a solution, but it should be corrected somewhere else. It will be left as is here.
       b +ℕ d
         ≡⟨ {!!} ⟩
       a +ℕ c +ℕ (a≤b .fst +ℕ c≤d .fst)
         ∎
-```
+````
 
 1. Substitute all `w` in the prior proof with its term.
-2. unpack `a≤b`  and `c≤d` and replace `a≤b .fst` and `c≤d .fst` to `v-a≤b` and `v-c≤d` respectively.
-3. Finally the hole saying corresponding; it just is refl.
-->
+1. unpack `a≤b`  and `c≤d` and replace `a≤b .fst` and `c≤d .fst` to `v-a≤b` and `v-c≤d` respectively.
+1. Finally the hole saying corresponding; it just is refl.
+   ->
 
-```haskell
+````haskell
     to a b c d (v-a≤b , p-a≤b) (v-c≤d , p-c≤d) .snd =
       b +ℕ d
         ≡⟨ ap (_+ℕ d) p-a≤b ⟩ -- ↓
@@ -223,7 +223,7 @@ Now our goal for the second component largerly mirrors the first, so we can copy
         ≡⟨ +ℕ-assoc a c (v-a≤b +ℕ v-c≤d) ⟩ -- ↑
       a +ℕ c +ℕ (v-a≤b +ℕ v-c≤d)
         ∎
-```
+````
 
 And we've solved `to`!
 
@@ -231,10 +231,9 @@ We can leave `≡⟨ {- w corresponds -} refl ⟩ -- ↕` to indicate that it is
 
 # Journal
 
-
 2026-11-04 Wk 45 Wed - 04:21 +03:00
 Dec-≤ℕ
-Through [[002 Weekly Mikan Problem Attempts 26 Wk 45]],
+Through [002 Weekly Mikan Problem Attempts 26 Wk 45](002%20Weekly%20Mikan%20Problem%20Attempts%2026%20Wk%2045.md),
 
 2026-11-04 Wk 45 Wed - 05:04 +03:00
 
@@ -244,7 +243,7 @@ These notes allow incremental clarifications to be logged. So if anyone has ques
 
 Anyway, I do not always indicate in the code to check the corresponding problem attempt entry. This is because, if it is *just* process notes, then the work should stand on its own. But because we have an explanation section above, not just journal notes, it is part of the mathematical work being produced, and thus as a work it is referenced.
 
-Similarly with `note-files`, I do not indicate I have dumps of that problem. Because I *should* be able to give a full account without showing notes. 
+Similarly with `note-files`, I do not indicate I have dumps of that problem. Because I *should* be able to give a full account without showing notes.
 
 The explanation is mathematical exposition. The process notes are just a space where we can record the resources and thoughts towards building it. Mathematicians can care about exposition and solution without wanting to see the notes (the journal notes here, as well as the `note-files` partial solution snapshots). For me as a writer, the process note helps in bulding the solution and exposition. And I guess my explanation here can serve as a sort of second-order exposition, as I explore the *process* of writing expositions, and may then take notes as I do so, and so on. Luckily, we're thinking about this in the notes, and the work stands on its own. The process notes can afford a partiality. I am not currently interested in writing an exposition about expositions, but this is perhaps part of the picture.
 
@@ -256,7 +255,7 @@ I'd like to not leave commented out code since it can diverge with refactors, bu
 
 2026-11-04 Wk 45 Wed - 06:04 +03:00
 
-```haskell
+````haskell
     inv : (a b c d : ℕ) → (a ≤ℕ b) → ((a +ℕ c) ≤ℕ (b +ℕ d)) → (c ≤ℕ d) 
     inv a b c d (v-a≤b , p-a≤b) (vₛ-a+c≤b+d , pₛ-a+c≤b+d) .fst = 999
       where
@@ -267,7 +266,7 @@ I'd like to not leave commented out code since it can diverge with refactors, bu
           c +ℕ w
             ∎
     inv a b c d a≤b a+c≤b+d .snd = {!!}
-```
+````
 
 We can refer to `(vₛ-a+c≤b+d , pₛ-a+c≤b+d)` as `vs` and `ps` respectively, where `s` is for sum, since the expression is a bit long.
 
@@ -277,7 +276,7 @@ We can't resolve this on its own like this.  To introduce `vₛ-a+c≤b+d` we ne
 
 We can try with `b` added to both sides:
 
-```haskell
+````haskell
         witness₁ : (w : ℕ) → b +ℕ d ≡ b +ℕ (c +ℕ w)
         witness₁ w =
           b +ℕ d
@@ -286,11 +285,11 @@ We can try with `b` added to both sides:
             ∎
         witness₀ : (w : ℕ) → d ≡ c +ℕ w
         witness₀ w = +ℕ-cancel-l-≃ b d (c +ℕ w) .map (witness₁ w)
-```
+````
 
 2026-11-04 Wk 45 Wed - 06:30 +03:00
 
-```haskell
+````haskell
     inv : (a b c d : ℕ) → (a ≤ℕ b) → ((a +ℕ c) ≤ℕ (b +ℕ d)) → (c ≤ℕ d) 
     inv a b c d (v-a≤b , p-a≤b) (vₛ-a+c≤b+d , pₛ-a+c≤b+d) .fst = 999
       where
@@ -308,7 +307,7 @@ We can try with `b` added to both sides:
         witness₀ w = +ℕ-cancel-l-≃ b d (c +ℕ w) .map (witness₁ w)
 
     inv a b c d a≤b a+c≤b+d .snd = {!!}
-```
+````
 
 This seems to only get us close to `vₛ-a+c≤b+d ≡ v-a≤b +ℕ w`.
 
@@ -330,11 +329,11 @@ The textbook only asked us to prove this for the stronger condition, but we're p
 
 2026-11-04 Wk 45 Wed - 08:27 +03:00
 
-Since we know that `vₛ-a+c≤b+d ≡ v-a≤b +ℕ w`, we can make a `Dec-≤ℕ` argument. Either `v-a≤b ≤ℕ vₛ-a+c≤b+d` or  `vₛ-a+c≤b+d <ℕ v-a≤b`. Well better call it `≤ℕ-dichotomy`, so that we can express directly the `<ℕ` instead of negating the prior case. 
+Since we know that `vₛ-a+c≤b+d ≡ v-a≤b +ℕ w`, we can make a `Dec-≤ℕ` argument. Either `v-a≤b ≤ℕ vₛ-a+c≤b+d` or  `vₛ-a+c≤b+d <ℕ v-a≤b`. Well better call it `≤ℕ-dichotomy`, so that we can express directly the `<ℕ` instead of negating the prior case.
 
 2026-11-04 Wk 45 Wed - 09:50 +03:00
 
-```haskell
+````haskell
     inv : (a b c d : ℕ) → (a ≤ℕ b) → ((a +ℕ c) ≤ℕ (b +ℕ d)) → (c ≤ℕ d) 
     inv a b c d (v-a≤b , p-a≤b) (vₛ-a+c≤b+d , pₛ-a+c≤b+d) = {!!}
       where
@@ -355,7 +354,7 @@ Since we know that `vₛ-a+c≤b+d ≡ v-a≤b +ℕ w`, we can make a `Dec-≤�
           --     vₛ-a+c≤b+d +ℕ v-vₛ≤v +ℕ d ≡ vₛ-a+c≤b+d +ℕ c
           --     vₛ-a+c≤b+d +ℕ (v-vₛ≤v +ℕ d) ≡ vₛ-a+c≤b+d +ℕ c
           --     v-vₛ≤v +ℕ d ≡ c
-```
+````
 
 So effectively we can simplify this to a `d ≤ℕ c`. But we need a contradiction, and not sure there's a way to get it here. So it doesn't seem the dichotomy argument will work.
 
@@ -365,28 +364,28 @@ Another thing to try: Solve an alternative, stronger version, t
 
 hen weaken it. We already solved this theorem for the case `a ≡ b` prior (`<ℕ-+ℕ-r-≃`).
 
-```haskell
+````haskell
     -- stronger version
     inv' : (a b c d : ℕ) → (a <ℕ b) → ((a +ℕ c) <ℕ (b +ℕ d)) → (c <ℕ d) 
     inv' a b c d a<b a+c<b+d = {!!}
 
     inv : (a b c d : ℕ) → (a ≤ℕ b) → ((a +ℕ c) ≤ℕ (b +ℕ d)) → (c ≤ℕ d) 
     inv a b c d (v-a≤b , p-a≤b) (vₛ-a+c≤b+d , pₛ-a+c≤b+d) = {!!}
-```
+````
 
 We can try induciton with the stronger one. Though better not to case split on `d` because since we'll have to find a contradiction in the assumptions for a `... < 0`.
 
 2026-11-04 Wk 45 Wed - 10:34 +03:00
 
-```haskell
+````haskell
     inv' : (a b c d : ℕ) → (a <ℕ b) → ((a +ℕ c) <ℕ (b +ℕ d)) → (c <ℕ d) 
-```
+````
 
 Actually this is false. Here is a counterexample:
 
 Let `c ≡ 0` , `d ≡ 0`, then we are asserting :
 
-```
+````
   ( (a <ℕ b) → ((a +ℕ c) <ℕ (b +ℕ d)) → (c <ℕ d) )
 ↔ ( (a <ℕ b) → ((a +ℕ 0) <ℕ (b +ℕ d)) → (c <ℕ d) )
 ↔ ( (a <ℕ b) → ((a +ℕ 0) <ℕ (b +ℕ d)) → (0 <ℕ d) )
@@ -394,7 +393,7 @@ Let `c ≡ 0` , `d ≡ 0`, then we are asserting :
 ↔ ( (a <ℕ b) → ((a +ℕ 0) <ℕ (b +ℕ 0)) → (0 <ℕ 0) )
 ↔ ( (a <ℕ b) → (a <ℕ (b +ℕ 0)) → (0 <ℕ 0) )
 ↔ ( (a <ℕ b) → (a <ℕ b) → (0 <ℕ 0) )
-```
+````
 
 But this can't be. The strong version is false. So that's out too.
 
@@ -402,11 +401,11 @@ Also renaming note and theorem.`≤ℕ-inequal-+ℕ-l` ->  `≤ℕ-inequal-+ℕ-
 
 2026-11-04 Wk 45 Wed - 11:11 +03:00
 
-There is in fact a counterexample for the weak version too. 
+There is in fact a counterexample for the weak version too.
 
 Let `a ≡ 0` , `d ≡ 0`, then we are asserting :
 
-```
+````
   ( (a ≤ℕ b) → ((a +ℕ c) ≤ℕ (b +ℕ d)) → (c ≤ℕ d) )
 ↔ ( (0 ≤ℕ b) → ((a +ℕ c) ≤ℕ (b +ℕ d)) → (c ≤ℕ d) )
 ↔ ( (0 ≤ℕ b) → ((0 +ℕ c) ≤ℕ (b +ℕ d)) → (c ≤ℕ d) )
@@ -415,7 +414,7 @@ Let `a ≡ 0` , `d ≡ 0`, then we are asserting :
 ↔ ( (0 ≤ℕ b) → (c ≤ℕ (b +ℕ 0)) → (c ≤ℕ 0) )
 ↔ ( (0 ≤ℕ b) → (c ≤ℕ b) → (c ≤ℕ 0) )
 ↔ ( (c ≤ℕ b) → (c ≤ℕ 0) )
-```
+````
 
 1 is less or equal than 1, but that won't imply 1 = 0.
 

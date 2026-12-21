@@ -2,11 +2,11 @@
 context_type: entry
 ---
 
-Parent: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I]]
+Parent: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I](../000%20Cubical%20Analysis%20I.md)
 
-Spawned by: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/008 Cubical Analysis I Thought Stream 26 Wk 45]]
+Spawned by: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/008 Cubical Analysis I Thought Stream 26 Wk 45](008%20Cubical%20Analysis%20I%20Thought%20Stream%2026%20Wk%2045.md)
 
-Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/008 Cubical Analysis I Thought Stream 26 Wk 45#^spawn-entry-fb7e29|^spawn-entry-fb7e29]]
+Spawned in: [^spawn-entry-fb7e29](008%20Cubical%20Analysis%20I%20Thought%20Stream%2026%20Wk%2045.md#spawn-entry-fb7e29)
 
 # What?
 
@@ -14,13 +14,13 @@ Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical
 
 2026-11-14 Wk 46 Sat - 23:25 +03:00
 
-Deprecated since we're phasing out the syntax: [[018 subst chain phasing out - Entry 26 Wk 46]]
+Deprecated since we're phasing out the syntax: [018 subst chain phasing out - Entry 26 Wk 46](018%20subst%20chain%20phasing%20out%20-%20Entry%2026%20Wk%2046.md)
 
 # Journal
 
 2026-11-04 Wk 45 Wed - 12:49 +03:00
 
-```haskell
+````haskell
   ((a +ℕ c) ≤ℕ (d +ℕ b))
     subst-refl
   (λ s → (a +ℕ c) ≤ℕ s)
@@ -30,11 +30,11 @@ Deprecated since we're phasing out the syntax: [[018 subst chain phasing out - E
 	
 -- Goal: b +ℕ d ≡ d +ℕ b
 -- Have: d +ℕ b ≡ b +ℕ d
-```
+````
 
 I didn't realize this. This is counterintuitive since it is opposite of path composition syntax!
 
-```haskell
+````haskell
 test : (b d : ℕ) → d +ℕ b ≡ b +ℕ d
 test b d =
   d +ℕ b
@@ -46,11 +46,11 @@ test b d =
 -- ———— Context ———————————————————————————————————————————————
 -- d : ℕ
 -- b : ℕ
-```
+````
 
 I need to swap the direction in `subst⟨_⟩`.
 
-```haskell
+````haskell
 module _
   {ℓ₁ ℓ₂ : Level}
   {A : Type ℓ₁}
@@ -62,13 +62,13 @@ module _
       → (b̂ : B â)
       → B a
     step-subst B p b̂ = subst B (sym p) b̂
-```
+````
 
 We begin taking from below, which should be `B â` not `B a`. So we need to apply `sym p`.
 
 I'll have to fix the previous ones I made, but it's a good opportunity to be consistent with adding `subst-refl` between each transform to make it clear.
 
-```haskell
+````haskell
         h0 : (a +ℕ zero) ≤ℕ (b +ℕ zero)
         h0 =
           (a +ℕ zero) ≤ℕ (b +ℕ zero)
@@ -81,11 +81,11 @@ I'll have to fix the previous ones I made, but it's a good opportunity to be con
             subst⟨ +ℕ-idr a ⟩
           a ≤ℕ b
             ∎subst a≤b
-```
+````
 
 should be more clear than
 
-```haskell
+````haskell
         h0 : (a +ℕ zero) ≤ℕ (b +ℕ zero)
         h0 =
           (λ s → (a +ℕ zero) ≤ℕ s)
@@ -94,15 +94,15 @@ should be more clear than
             subst⟨ +ℕ-idr a ⟩
           a ≤ℕ b
             ∎subst a≤b
-```
+````
 
 which would need more parsing, and more so in less trivial cases.
 
 2026-11-05 Wk 45 Thu - 05:12 +03:00
 
-Since transport moves from below to above, where the goal is at the first statement, I guess it should be as before. Path composition syntax has the goal *below* so we would expect paths to go up to down. 
+Since transport moves from below to above, where the goal is at the first statement, I guess it should be as before. Path composition syntax has the goal *below* so we would expect paths to go up to down.
 
-```haskell
+````haskell
 module _
   {ℓ₁ ℓ₂ : Level}
   {A : Type ℓ₁}
@@ -118,7 +118,7 @@ module _
       → (b : B a)
       → B â
     step-subst B p b = subst B (sym p) b
-```
+````
 
 Anyway for now I think it is better to still be consistent with path composition chains when it comes to supply paths. When we're building subst chains, we will need to be aware that the type of our expression is from the furthest one up.
 
@@ -136,13 +136,13 @@ Anyway, I've already made the mistake of assuming `_∎subst_` is below, and wri
 
 We're going to include this too.
 
-```
+````
     -- Supply an initial definition to transform
     _→subst_ : (B : Type ℓ) → B → B
     B →subst b = b
-```
+````
 
-This will warrant a change to the explanation in [[009 Subst template strategy entry 26 wk 45 - Latest - Deprecated]]
+This will warrant a change to the explanation in [009 Subst template strategy entry 26 wk 45 - Latest - Deprecated](009%20Subst%20template%20strategy%20entry%2026%20wk%2045%20-%20Latest%20-%20Deprecated.md)
 
 2026-11-05 Wk 45 Thu - 09:18 +03:00
 
@@ -152,4 +152,4 @@ Unfortunately according to https://agda.readthedocs.io/en/latest/language/mixfix
 
 Snapshot at `/home/lan/src/cloned/cb/lan22h-experiments/note-files/proj/c06dcc-mikan-problem-logs/partial-dumps/general/step-subst.agda` `(2)`.
 
-[[009 Subst template strategy entry 26 wk 45 - Latest - Deprecated]] Version 3 should correspond.
+[009 Subst template strategy entry 26 wk 45 - Latest - Deprecated](009%20Subst%20template%20strategy%20entry%2026%20wk%2045%20-%20Latest%20-%20Deprecated.md) Version 3 should correspond.

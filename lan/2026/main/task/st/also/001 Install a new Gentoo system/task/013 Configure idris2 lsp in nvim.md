@@ -3,11 +3,11 @@ context_type: task
 status: todo
 ---
 
-Parent: [[lan/2026/main/task/st/also/001 Install a new Gentoo system/001 Install a new Gentoo system]]
+Parent: [lan/2026/main/task/st/also/001 Install a new Gentoo system/001 Install a new Gentoo system](../001%20Install%20a%20new%20Gentoo%20system.md)
 
-Spawned by: [[lan/2026/main/task/st/also/001 Install a new Gentoo system/entry/006 Configuring nvim on new gentoo install]]
+Spawned by: [lan/2026/main/task/st/also/001 Install a new Gentoo system/entry/006 Configuring nvim on new gentoo install](../entry/006%20Configuring%20nvim%20on%20new%20gentoo%20install.md)
 
-Spawned in: [[lan/2026/main/task/st/also/001 Install a new Gentoo system/entry/006 Configuring nvim on new gentoo install#^spawn-task-4dd8f8|^spawn-task-4dd8f8]]
+Spawned in: [^spawn-task-4dd8f8](../entry/006%20Configuring%20nvim%20on%20new%20gentoo%20install.md#spawn-task-4dd8f8)
 
 # Journal
 
@@ -19,11 +19,11 @@ https://github.com/neovim/nvim-lspconfig/blob/master/doc/configs.md#idris2_lsp
 
 Though we already have
 
-```sh
+````sh
 # in /home/lan/src/cloned/cb/lan22h/dotfiles/etc/nvim/init_d/plugin/init.lua
 vim.pack.add{ { src = 'https://github.com/idris-community/idris2-nvim' }, }
-```
+````
 
-- `/home/lan/src/cloned/cb/lan22h/dotfiles/etc/nvim/init_d/lsp/idris/init.lua`
+* `/home/lan/src/cloned/cb/lan22h/dotfiles/etc/nvim/init_d/lsp/idris/init.lua`
 
 --/

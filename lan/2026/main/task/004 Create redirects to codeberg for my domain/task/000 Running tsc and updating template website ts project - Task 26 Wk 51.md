@@ -3,17 +3,17 @@ context_type: task
 status: todo
 ---
 
-Parent: [[lan/2026/main/task/004 Create redirects to codeberg for my domain/004 Create redirects to codeberg for my domain]]
+Parent: [lan/2026/main/task/004 Create redirects to codeberg for my domain/004 Create redirects to codeberg for my domain](../004%20Create%20redirects%20to%20codeberg%20for%20my%20domain.md)
 
-Spawned by: [[lan/2026/main/task/004 Create redirects to codeberg for my domain/004 Create redirects to codeberg for my domain]]
+Spawned by: [lan/2026/main/task/004 Create redirects to codeberg for my domain/004 Create redirects to codeberg for my domain](../004%20Create%20redirects%20to%20codeberg%20for%20my%20domain.md)
 
-Spawned in: [[lan/2026/main/task/004 Create redirects to codeberg for my domain/004 Create redirects to codeberg for my domain#^spawn-task-922e28|^spawn-task-922e28]]
+Spawned in: [^spawn-task-922e28](../004%20Create%20redirects%20to%20codeberg%20for%20my%20domain.md#spawn-task-922e28)
 
 # Journal
 
 2026-12-21 Wk 52 Mon - 00:04 +03:00
 
-```sh
+````sh
 # in /home/lan/src/cloned/cb/lan22h-experiments/lan-exp-journal/jrn/2026/wk51/y26wk51_pr000_basic_website_ts
 
 npm run build
@@ -33,13 +33,13 @@ To get access to the TypeScript compiler, tsc, from the command line either:
 - Use npm install typescript to first add TypeScript to your project before using npx
 - Use yarn to avoid accidentally running code from un-installed packages
 ERROR: "check:ts" exited with 1.
-```
+````
 
 Still occurs after `npm install typescript`.
 
 https://stackoverflow.com/a/68511441,
 
-```sh
+````sh
 su
 npm uninstall -g tsc
 npm install -gD typescript
@@ -47,21 +47,21 @@ npm install -gD typescript
 # /home/lan/src/cloned/cb/lan22h-experiments/lan-exp-journal/jrn/2026/wk51/y26wk51_pr000_basic_website_ts
 npm uninstall tsc
 npm install -D typescript
-```
+````
 
-`tsc` in the project is still `v6.0.3` (`npx tsc --version`, in-project) instead of `v7.1.2` (out-of-project), so 
+`tsc` in the project is still `v6.0.3` (`npx tsc --version`, in-project) instead of `v7.1.2` (out-of-project), so
 
-```sh
+````sh
 # /home/lan/src/cloned/cb/lan22h-experiments/lan-exp-journal/jrn/2026/wk51/y26wk51_pr000_basic_website_ts
 npm update
 npm upgrade
-```
+````
 
 This is not enough. Still getting `v6.0.3`, corresponding to the values in `package.json`.
 
 https://stackoverflow.com/a/16074029,
 
-```sh
+````sh
 # /home/lan/src/cloned/cb/lan22h-experiments/lan-exp-journal/jrn/2026/wk51/y26wk51_pr000_basic_website_ts
 npx npm-check-updates -u
 
@@ -98,9 +98,9 @@ Major version zero   Anything may change
  posthtml  ^0.16.6  →  ^0.17.0
 
 Run npm install to install new versions.
-```
+````
 
-```sh
+````sh
 # /home/lan/src/cloned/cb/lan22h-experiments/lan-exp-journal/jrn/2026/wk51/y26wk51_pr000_basic_website_ts
 npm install 
 
@@ -125,11 +125,11 @@ node_modules/@babel/core
     dev @babel/preset-env@"^8.1.5" from the root project
 
 Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.
-```
+````
 
 2026-12-21 Wk 52 Mon - 00:58 +03:00
 
-```sh
+````sh
 # in /home/lan/src/cloned/cb/lan22h-experiments/lan-exp-journal/jrn/2026/wk51/y26wk51_pr000_basic_website_ts
 
 npm cache clean
@@ -144,7 +144,7 @@ npm error On the other hand, if you're debugging an issue with the installer, or
 npm error
 npm error If you're sure you want to delete the entire cache, rerun this command with --force.
 npm error A complete log of this run can be found in: /home/lan/.npm/_logs/2026-12-20T21_58_25_298Z-debug-0.log
-```
+````
 
 Yup, `npm cache clean --force` did not help. Next I tried removing `package-lock.json`, but also no good.
 
@@ -152,7 +152,7 @@ Not sure what `Found: @babel/preset-env@7.29.20` is pointing to.
 
 Next, I tried `rm -rf node_modules/`, and this particular error was bypassed.
 
-```sh
+````sh
 # in /home/lan/src/cloned/cb/lan22h-experiments/lan-exp-journal/jrn/2026/wk51/y26wk51_pr000_basic_website_ts
 
 npm install
@@ -177,9 +177,9 @@ npm error
 npm error For a full report see:
 npm error /home/lan/.npm/_logs/2026-12-20T22_07_21_026Z-eresolve-report.txt
 npm error A complete log of this run can be found in: /home/lan/.npm/_logs/2026-12-20T22_07_21_026Z-debug-0.log
-```
+````
 
-So now this is too new for `typescript-eslint`. 
+So now this is too new for `typescript-eslint`.
 
 https://typescript-eslint.io/users/dependency-versions/ says there is some eslint versions `^8.57.0 || ^9.0.0 || ^10.0.0`
 
@@ -189,7 +189,7 @@ I guess I'll reduce typescript to `^6.1.0` to work with this.
 
 2026-12-21 Wk 52 Mon - 01:24 +03:00
 
-```
+````
 npm error code ERESOLVE
 npm error ERESOLVE could not resolve
 npm error
@@ -201,7 +201,6 @@ npm error
 npm error Could not resolve dependency:
 npm error peerOptional cssnano@"^7.0.0 || ^8.0.0 || ^9.0.0" from htmlnano@3.8.0
 [...]
-```
+````
 
 Reducing cssnano from `^10.2.0` to `^9.0.0`.
-

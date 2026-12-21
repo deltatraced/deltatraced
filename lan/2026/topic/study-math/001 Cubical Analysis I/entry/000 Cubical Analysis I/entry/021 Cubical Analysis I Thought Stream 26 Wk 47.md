@@ -2,17 +2,17 @@
 context_type: entry
 ---
 
-Parent: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I]]
+Parent: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I](../000%20Cubical%20Analysis%20I.md)
 
-Spawned by: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/000 Cubical Analysis I Thought Stream]]
+Spawned by: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/000 Cubical Analysis I Thought Stream](000%20Cubical%20Analysis%20I%20Thought%20Stream.md)
 
-Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/000 Cubical Analysis I Thought Stream#^spawn-entry-cdefae|^spawn-entry-cdefae]]
+Spawned in: [^spawn-entry-cdefae](000%20Cubical%20Analysis%20I%20Thought%20Stream.md#spawn-entry-cdefae)
 
-Prev: [[016 Cubical Analysis I Thought Stream 26 Wk 46]]
+Prev: [016 Cubical Analysis I Thought Stream 26 Wk 46](016%20Cubical%20Analysis%20I%20Thought%20Stream%2026%20Wk%2046.md)
 
-Next: [[028 Cubical Analysis I Thought Stream 26 Wk 48]]
+Next: [028 Cubical Analysis I Thought Stream 26 Wk 48](028%20Cubical%20Analysis%20I%20Thought%20Stream%2026%20Wk%2048.md)
 
-General: [[021 TSW 26 Wk 47]]
+General: [021 TSW 26 Wk 47](../../../../../../main/entry/007%20Thought%20Stream%20Weeks/entry/021%20TSW%2026%20Wk%2047.md)
 
 # Journal
 
@@ -23,10 +23,11 @@ On the proof `ℤ≃ℤ─`, and building related lemmas. We're getting blocked 
 This obstacle came up before also when proving things about definitions which split on cases of a decision point, or trichotomy.
 
 There's also a lot of accessory lemmas we can prove alongside trichotomy and dichotomy of the integers `ℤ`:
+
 1. Provide a nice interface for those proofs. Often we don't need the disjunction proofs because we just need to split on the cases. So we use `_⊎₃_⊎₃_`.
-2. Provide definitions `ℤ-is-positive, ℤ-is-strictly-positive, ℤ-is-strictly-negative` and prove they are all propositions, so that we can prove the entire trichotomy itself is propositional.
-3. It helps to create definitions like `ℤ-trichotomy-type : (a : ℤ) → Type ℓ-zero` so that we don't have to rewrite nested dependent pairs and exclusive union every time.
-4. We do the above also for the dichotomy on `ℤ`.
+1. Provide definitions `ℤ-is-positive, ℤ-is-strictly-positive, ℤ-is-strictly-negative` and prove they are all propositions, so that we can prove the entire trichotomy itself is propositional.
+1. It helps to create definitions like `ℤ-trichotomy-type : (a : ℤ) → Type ℓ-zero` so that we don't have to rewrite nested dependent pairs and exclusive union every time.
+1. We do the above also for the dichotomy on `ℤ`.
 
 2026-11-18 Wk 47 Wed - 22:36 +03:00
 
@@ -38,7 +39,7 @@ Also `isProp-ℤ-is-positive` is inconsistent in naming conventions. Let's make 
 
 2026-11-18 Wk 47 Wed - 23:32 +03:00
 
-Spawn [[022 Removing repetition with isPropositionalMap for ℤ-is-positive and friends - Entry 26 Wk 47]] ^spawn-entry-29d1ca
+Spawn [022 Removing repetition with isPropositionalMap for ℤ-is-positive and friends - Entry 26 Wk 47](022%20Removing%20repetition%20with%20isPropositionalMap%20for%20%E2%84%A4-is-positive%20and%20friends%20-%20Entry%2026%20Wk%2047.md) ^spawn-entry-29d1ca
 
 2026-11-19 Wk 47 Thu - 23:21 +03:00
 
@@ -53,7 +54,7 @@ Definitions like `sucℤ-≃` also means that `sucℤ` is invertible, but we add
 
 --/ 2026-11-20 Wk 47 Fri - 02:20 +03:00
 
-Hmm... We have other definitions, like `<ℕ-cancel-suc-≃` which behave similarly. We will revert back to `isInjection-≃` to maintain consistency with these. We add that `-≃` in the end in general to upgrade a mapping definition to an equivalence definition, so it often applies at the definition level. 
+Hmm... We have other definitions, like `<ℕ-cancel-suc-≃` which behave similarly. We will revert back to `isInjection-≃` to maintain consistency with these. We add that `-≃` in the end in general to upgrade a mapping definition to an equivalence definition, so it often applies at the definition level.
 
 We can read `-≃` as "invertible".
 
@@ -67,7 +68,7 @@ Let's also change `isSet-...` to `forSets-...` whenever we include this prefix o
 
 2026-11-20 Wk 47 Fri - 03:17 +03:00
 
-We can compose injections, and they will remain injections: `isInjection-∘`. And if we're operating under sets, we're `forSets-isInjection-≃-∘` then they're invertible too. It might be that injections are always invertible but I don't yet have a proof nor a refutation of this. 
+We can compose injections, and they will remain injections: `isInjection-∘`. And if we're operating under sets, we're `forSets-isInjection-≃-∘` then they're invertible too. It might be that injections are always invertible but I don't yet have a proof nor a refutation of this.
 
 2026-11-20 Wk 47 Fri - 04:23 +03:00
 
@@ -81,7 +82,7 @@ They did induction principle on integers by 3 cases, zero, proceeding from posit
 
 I guess packaged like this:
 
-```haskell
+````haskell
 record SetQuotient : Type (ℓ-suc ℓ-zero) where
   constructor newSetQuotient
   field
@@ -109,4 +110,4 @@ SetQuotient-ℤ─ .SetQuotient.SQ-~-sym = ~ℤ─ₛ-sym
 SetQuotient-ℤ─ .SetQuotient.SQ-~-trans = ~ℤ─ₛ-trans
 SetQuotient-ℤ─ .SetQuotient.SQ-data = ℤ─-data
 SetQuotient-ℤ─ .SetQuotient.SQ-quotient = ℤ─-quotient
-```
+````

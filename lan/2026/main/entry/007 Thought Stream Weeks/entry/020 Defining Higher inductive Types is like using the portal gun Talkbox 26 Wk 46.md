@@ -2,11 +2,11 @@
 context_type: entry
 ---
 
-Parent: [[lan/2026/main/entry/007 Thought Stream Weeks/007 Thought Stream Weeks]]
+Parent: [lan/2026/main/entry/007 Thought Stream Weeks/007 Thought Stream Weeks](../007%20Thought%20Stream%20Weeks.md)
 
-Spawned by: [[019 Talkbox 26 Wk 46]]
+Spawned by: [019 Talkbox 26 Wk 46](019%20Talkbox%2026%20Wk%2046.md)
 
-Spawned in: [[019 Talkbox 26 Wk 46#^spawn-entry-764482|^spawn-entry-764482]]
+Spawned in: [^spawn-entry-764482](019%20Talkbox%2026%20Wk%2046.md#spawn-entry-764482)
 
 # Defining Higher inductive Types is like using the portal gun
 

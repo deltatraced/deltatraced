@@ -2,11 +2,11 @@
 context_type: entry
 ---
 
-Parent: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I]]
+Parent: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/000 Cubical Analysis I](../000%20Cubical%20Analysis%20I.md)
 
-Spawned by: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/025 Reading Hott Book Thought Stream 26 Wk 48]]
+Spawned by: [lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/025 Reading Hott Book Thought Stream 26 Wk 48](025%20Reading%20Hott%20Book%20Thought%20Stream%2026%20Wk%2048.md)
 
-Spawned in: [[lan/2026/topic/study-math/001 Cubical Analysis I/entry/000 Cubical Analysis I/entry/025 Reading Hott Book Thought Stream 26 Wk 48#^spawn-entry-693b9a|^spawn-entry-693b9a]]
+Spawned in: [^spawn-entry-693b9a](025%20Reading%20Hott%20Book%20Thought%20Stream%2026%20Wk%2048.md#spawn-entry-693b9a)
 
 # Journal
 
@@ -24,7 +24,7 @@ Here they motivate homotopy as a notion of equality of paths because strict equa
 
 Though it is true for sets:
 
-```haskell
+````haskell
 module _
   {ℓ₁ : Level}
   {A : Type ℓ₁}
@@ -35,9 +35,8 @@ module _
       → (p : a₀ ≡ a₁)
       → (p ∙ (sym p)) ≡ refl
     forSets-∙-elim sA p i = sA a₀ a₀ (p ∙ sym p) (λ i → a₀) i
-```
+````
 
 (/quote)
 
 This is generally true too. See `∙-invr`. The point was more about `p ∙ p⁻¹ ＝ refl` being too strong. So we don't need that `forSets` definition either because we already have a more general theorem. We just construct that square with a 2D hcomp (filling a cube) as we did there.
-

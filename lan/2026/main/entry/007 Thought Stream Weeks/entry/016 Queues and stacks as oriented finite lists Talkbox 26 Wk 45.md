@@ -1,15 +1,15 @@
 ---
 context_type: entry
 tags:
-  - math
-  - data-structures
+- math
+- data-structures
 ---
 
-Parent: [[lan/2026/main/entry/007 Thought Stream Weeks/007 Thought Stream Weeks]]
+Parent: [lan/2026/main/entry/007 Thought Stream Weeks/007 Thought Stream Weeks](../007%20Thought%20Stream%20Weeks.md)
 
-Spawned by: [[lan/2026/main/entry/007 Thought Stream Weeks/entry/013 Talkbox 26 Wk 45]]
+Spawned by: [lan/2026/main/entry/007 Thought Stream Weeks/entry/013 Talkbox 26 Wk 45](013%20Talkbox%2026%20Wk%2045.md)
 
-Spawned in: [[lan/2026/main/entry/007 Thought Stream Weeks/entry/013 Talkbox 26 Wk 45#^spawn-entry-0b039e|^spawn-entry-0b039e]]
+Spawned in: [^spawn-entry-0b039e](013%20Talkbox%2026%20Wk%2045.md#spawn-entry-0b039e)
 
 # Queues and stacks as oriented finite lists
 
